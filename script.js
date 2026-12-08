@@ -89,6 +89,7 @@ const mobileMenu = $('#mobile-menu');
 function setMenu(open) {
   menuBtn.classList.toggle('open', open);
   mobileMenu.classList.toggle('open', open);
+  document.documentElement.classList.toggle('menu-locked', open);
   document.body.classList.toggle('menu-locked', open);
   menuBtn.setAttribute('aria-expanded', open);
   mobileMenu.setAttribute('aria-hidden', !open);
