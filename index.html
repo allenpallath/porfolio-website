@@ -633,7 +633,7 @@
             <div class="project-head">
               <h3>Gym<span class="ser">Track</span></h3>
               <div class="project-type">
-                <span class="num">— Workout tracker</span>
+                <span class="num">— Workout tracker web app</span>
                 <span class="own-tag">Personal project</span>
               </div>
             </div>
@@ -641,17 +641,17 @@
               <div class="phone-row" role="group" aria-label="GymTrack screens">
                 <img
                   class="shot"
-                  src="assets/projects/gymtrack-routine.webp"
+                  src="assets/projects/gymtrack-progress.webp"
                   srcset="
-                    assets/projects/gymtrack-routine-320.webp 320w,
-                    assets/projects/gymtrack-routine.webp 485w
+                    assets/projects/gymtrack-progress-320.webp 320w,
+                    assets/projects/gymtrack-progress.webp 485w
                   "
                   sizes="(max-width: 600px) 145px, (max-width: 800px) 30vw, 200px"
                   width="485"
                   height="980"
                   loading="lazy"
                   decoding="async"
-                  alt="GymTrack routine editor with sets, reps, weights and a progression rule"
+                  alt="GymTrack progress page with weekly volume and exercise progress graphs"
                 />
                 <img
                   class="shot"
@@ -669,17 +669,17 @@
                 />
                 <img
                   class="shot"
-                  src="assets/projects/gymtrack-exercise-guide.webp"
+                  src="assets/projects/gymtrack-routine.webp"
                   srcset="
-                    assets/projects/gymtrack-exercise-guide-320.webp 320w,
-                    assets/projects/gymtrack-exercise-guide.webp 485w
+                    assets/projects/gymtrack-routine-320.webp 320w,
+                    assets/projects/gymtrack-routine.webp 485w
                   "
                   sizes="(max-width: 600px) 145px, (max-width: 800px) 30vw, 200px"
                   width="485"
                   height="980"
                   loading="lazy"
                   decoding="async"
-                  alt="GymTrack exercise guide for the barbell squat with the muscles it works"
+                  alt="GymTrack routine editor with sets, reps, weights and a progression rule"
                 />
               </div>
               <div class="project-shots">
@@ -715,8 +715,8 @@
             </div>
             <div class="project-info">
               <p>
-                Mobile-first app for planning routines, logging live sessions and
-                tracking progress, with 870+ exercises.
+                A mobile-first web app for planning routines, logging live sessions and
+                tracking progress with graphs, with 870+ exercises.
               </p>
               <h4 class="detail-label">What I did</h4>
               <ul class="exp-points">
@@ -763,6 +763,56 @@
 
           <article class="project project-text reveal-scale">
             <div class="project-info">
+              <h3>Service <span class="ser">Request</span> Suite</h3>
+              <div class="project-type">
+                <span class="num">— Enterprise</span>
+              </div>
+              <p>
+                A suite for creating and tracking service requests. It has two apps in
+                one monorepo: one to build the forms, and one where users fill them in.
+              </p>
+            </div>
+            <div class="project-info">
+              <h4 class="detail-label">What I did</h4>
+              <ul class="exp-points">
+                <li>
+                  Planned and owned the whole frontend, leading and guiding five
+                  developers
+                </li>
+                <li>
+                  Created the shared component library used by both apps in the
+                  monorepo
+                </li>
+                <li>
+                  Architected the new projects joining the suite as microfrontends
+                </li>
+                <li>
+                  Built a drag-and-drop form builder in one app, with the forms
+                  filled in by users in the other
+                </li>
+                <li>
+                  Moved the code to modern Angular, with standalone components and
+                  the new syntaxes
+                </li>
+                <li>
+                  Introduced deferred loading, which sped up loading, reduced memory
+                  use and improved performance
+                </li>
+              </ul>
+              <div class="tag-row">
+                <span>Angular v20</span>
+                <span>TypeScript</span>
+                <span>Microfrontends</span>
+                <span>Tailwind</span>
+                <span>RxJS</span>
+                <span>Monorepo</span>
+                <span>Standalone components</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project project-text reveal-scale">
+            <div class="project-info">
               <h3>Lab <span class="ser">Information</span> System</h3>
               <div class="project-type">
                 <span class="num">— Healthcare</span>
@@ -780,7 +830,7 @@
                   Federation
                 </li>
                 <li>
-                  Used NgRx for state
+                  Used NgRx for state management
                 </li>
                 <li>
                   Built graphs, analytics and lab report screens
@@ -791,75 +841,6 @@
                 <span>Microfrontends</span>
                 <span>Module Federation</span>
                 <span>NgRx</span>
-              </div>
-            </div>
-          </article>
-
-          <article class="project project-text reveal-scale">
-            <div class="project-info">
-              <h3>Service <span class="ser">Request</span> Suite</h3>
-              <div class="project-type">
-                <span class="num">— Enterprise</span>
-              </div>
-              <p>
-                A suite of apps for creating and tracking service requests.
-              </p>
-            </div>
-            <div class="project-info">
-              <h4 class="detail-label">What I did</h4>
-              <ul class="exp-points">
-                <li>
-                  Worked on the service request app in a microfrontend architecture
-                </li>
-                <li>
-                  Worked on a console app that creates the dynamic forms used in service
-                  requests
-                </li>
-                <li>
-                  Worked on a library of common components shared across the suite
-                </li>
-              </ul>
-              <div class="tag-row">
-                <span>Angular v20</span>
-                <span>TypeScript</span>
-                <span>Microfrontends</span>
-                <span>Tailwind</span>
-                <span>RxJS</span>
-              </div>
-            </div>
-          </article>
-
-          <article class="project project-text reveal-scale">
-            <div class="project-info">
-              <h3>DNA Sample <span class="ser">Dashboard</span></h3>
-              <div class="project-type">
-                <span class="num">— Healthcare</span>
-              </div>
-              <p>
-                A dashboard for managing incoming DNA samples and seeing the status of
-                each one.
-              </p>
-            </div>
-            <div class="project-info">
-              <h4 class="detail-label">What I did</h4>
-              <ul class="exp-points">
-                <li>
-                  Built pages for the different types of DNA sample
-                </li>
-                <li>
-                  Built listing pages with pagination
-                </li>
-                <li>
-                  Built reactive forms and file uploads
-                </li>
-                <li>
-                  Added sign-in with Azure SSO
-                </li>
-              </ul>
-              <div class="tag-row">
-                <span>Angular v16</span>
-                <span>Reactive Forms</span>
-                <span>Azure SSO</span>
               </div>
             </div>
           </article>
@@ -1092,6 +1073,41 @@
 
           <article class="project project-text reveal-scale">
             <div class="project-info">
+              <h3>DNA Sample <span class="ser">Dashboard</span></h3>
+              <div class="project-type">
+                <span class="num">— Healthcare</span>
+              </div>
+              <p>
+                A dashboard for managing incoming DNA samples and seeing the status of
+                each one.
+              </p>
+            </div>
+            <div class="project-info">
+              <h4 class="detail-label">What I did</h4>
+              <ul class="exp-points">
+                <li>
+                  Built pages for the different types of DNA sample
+                </li>
+                <li>
+                  Built listing pages with pagination
+                </li>
+                <li>
+                  Built reactive forms and file uploads
+                </li>
+                <li>
+                  Added sign-in with Azure SSO
+                </li>
+              </ul>
+              <div class="tag-row">
+                <span>Angular v16</span>
+                <span>Reactive Forms</span>
+                <span>Azure SSO</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project project-text reveal-scale">
+            <div class="project-info">
               <h3>EPUB Reader <span class="ser">for Angular</span></h3>
               <div class="project-type">
                 <span class="num">— Public package</span>
@@ -1128,10 +1144,15 @@
               <h4 class="detail-label">What I did</h4>
               <ul class="exp-points">
                 <li>
-                  Built it as an Angular PWA, with server-rendered public pages for SEO
+                  Migrated the PWA to server-side rendering (SSR) for its public pages
                 </li>
                 <li>
-                  Built event creation, vendor search and messaging, and progress tracking
+                  Reworked the UI and logic of multiple screens for a better user
+                  flow and UX
+                </li>
+                <li>
+                  Built event creation, vendor search and messaging, and progress
+                  tracking
                 </li>
                 <li>
                   Added image and video uploads and Google login
@@ -1231,7 +1252,7 @@
           </div>
           <div class="stat-cell">
             <div class="counter-num" data-count="15">15</div>
-            <div class="label">Projects shipped</div>
+            <div class="label">Professional projects shipped</div>
           </div>
           <div class="stat-cell">
             <div class="counter-num" data-count="50">50</div>
@@ -1255,7 +1276,10 @@
           </div>
           <div class="fact-row">
             <span class="k">Stack</span
-            ><span class="v">Angular · TypeScript · RxJS · NgRx</span>
+            ><span class="v"
+              >Angular&nbsp;· TypeScript&nbsp;· RxJS&nbsp;· NgRx&nbsp;· React&nbsp;·
+              Next.js&nbsp;· Node.js</span
+            >
           </div>
           <div class="fact-row">
             <span class="k">Focus</span
@@ -1424,7 +1448,7 @@
             </div>
             <div class="bar-wrap"><div class="bar"></div></div>
           </div>
-          <div class="skill-row" style="--w: 88%">
+          <div class="skill-row" style="--w: 50%">
             <span class="num">/02</span>
             <span class="name">React + <span class="ser">Next.js</span></span>
             <div class="tags">
@@ -1520,7 +1544,7 @@
 
     <section id="contact" class="contact">
       <div class="wrap">
-        <div class="contact-eyebrow">— Available for collaboration</div>
+        <div class="contact-eyebrow">— Open to work</div>
         <h2 class="reveal">
           Got a frontend<br />problem worth <span class="ser">solving</span>?
         </h2>
