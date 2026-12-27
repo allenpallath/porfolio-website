@@ -5,15 +5,15 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
 
     <!-- Primary SEO -->
-    <title>Allen Thomas Pallath — Senior Software Engineer</title>
+    <title>Allen Thomas Pallath — Senior Frontend Engineer (Angular)</title>
     <meta
       name="description"
-      content="Allen Thomas Pallath — Senior Frontend Engineer with 6+ years building scalable Angular apps in TypeScript, RxJS & NgRx. Microfrontends, i18n, SSR & performance."
+      content="Senior frontend engineer in Kochi, India, with 6+ years in Angular, TypeScript and NgRx. Cut rendering time by 50% and led a team of five. Open to work."
     />
     <meta name="author" content="Allen Thomas Pallath" />
     <meta
       name="keywords"
-      content="Allen Thomas Pallath, Senior Software Engineer, Senior Frontend Engineer, Angular Developer, Angular v22, TypeScript, RxJS, NgRx, React, Next.js, microfrontends, monorepo, i18n, SSR, web performance, REST APIs, JWT, Node.js, Claude Code, GitHub Copilot, Cursor, AI-assisted development, Kochi, Kerala"
+      content="Allen Thomas Pallath, Senior Frontend Engineer, Senior Software Engineer, Angular Developer, Angular v22, TypeScript, RxJS, NgRx, React, Next.js, Three.js, microfrontends, Module Federation, monorepo, i18n, Angular SSR, web performance, frontend developer Kochi, Kerala, India, open to work"
     />
     <meta name="robots" content="index, follow, max-image-preview:large" />
 
@@ -28,11 +28,11 @@
     <meta property="og:site_name" content="Allen Thomas Pallath" />
     <meta
       property="og:title"
-      content="Allen Thomas Pallath — Senior Software Engineer"
+      content="Allen Thomas Pallath — Senior Frontend Engineer (Angular)"
     />
     <meta
       property="og:description"
-      content="Senior Frontend Engineer with 6+ years building scalable, high-performance Angular apps — shared component libraries, i18n, microfrontends and SSR."
+      content="I build frontend apps that stay fast as they grow. 6+ years in Angular, TypeScript, RxJS and NgRx. See my projects. Open to work."
     />
     <meta property="og:url" content="https://allenpallath.com/" />
     <meta property="og:locale" content="en_US" />
@@ -48,15 +48,19 @@
     <meta name="twitter:card" content="summary_large_image" />
     <meta
       name="twitter:title"
-      content="Allen Thomas Pallath — Senior Software Engineer"
+      content="Allen Thomas Pallath — Senior Frontend Engineer (Angular)"
     />
     <meta
       name="twitter:description"
-      content="Senior Frontend Engineer with 6+ years building scalable, high-performance Angular apps — shared component libraries, i18n, microfrontends and SSR."
+      content="I build frontend apps that stay fast as they grow. 6+ years in Angular, TypeScript, RxJS and NgRx. See my projects. Open to work."
     />
     <meta
       name="twitter:image"
       content="https://allenpallath.com/og-image.png"
+    />
+    <meta
+      name="twitter:image:alt"
+      content="Allen Thomas Pallath — Senior Software Engineer"
     />
 
     <meta name="theme-color" content="#c1ff48" />
@@ -67,74 +71,153 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
+    <!-- Without JavaScript nothing triggers the reveals, so show everything -->
+    <noscript>
+      <style>
+        .reveal,
+        .reveal-left,
+        .reveal-right,
+        .reveal-scale,
+        .stagger > *,
+        .split .word > span {
+          opacity: 1;
+          transform: none;
+        }
+      </style>
+    </noscript>
 
-    <!-- Structured data: Person (rich results) -->
+    <!-- Structured data: the site, this profile page, Allen and his public projects -->
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "Person",
-        "name": "Allen Thomas Pallath",
-        "url": "https://allenpallath.com/",
-        "jobTitle": "Senior Software Engineer",
-        "description": "Senior frontend engineer with 6+ years building scalable, high-performance web applications in Angular, TypeScript, RxJS and NgRx.",
-        "email": "mailto:allenpallath@gmail.com",
-        "telephone": "+91-9946279941",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Kochi",
-          "addressRegion": "Kerala",
-          "addressCountry": "IN"
-        },
-        "alumniOf": {
-          "@type": "CollegeOrUniversity",
-          "name": "Sahrdaya College of Engineering & Technology"
-        },
-        "knowsAbout": [
-          "Angular",
-          "TypeScript",
-          "JavaScript",
-          "RxJS",
-          "NgRx",
-          "Redux",
-          "React",
-          "Next.js",
-          "Microfrontends",
-          "Monorepos",
-          "Internationalization (i18n)",
-          "Server-Side Rendering",
-          "Progressive Web Apps",
-          "Design Systems",
-          "Web Performance",
-          "REST APIs",
-          "WebSockets",
-          "JWT Authentication",
-          "Azure SSO",
-          "Node.js",
-          "Tailwind CSS",
-          "GitHub Actions",
-          "AI-Assisted Development",
-          "Claude Code",
-          "GitHub Copilot",
-          "Cursor"
-        ],
-        "sameAs": [
-          "https://github.com/allenpallath",
-          "https://www.linkedin.com/in/allenpallath"
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://allenpallath.com/#website",
+            "url": "https://allenpallath.com/",
+            "name": "Allen Thomas Pallath",
+            "inLanguage": "en"
+          },
+          {
+            "@type": "ProfilePage",
+            "@id": "https://allenpallath.com/#page",
+            "url": "https://allenpallath.com/",
+            "name": "Allen Thomas Pallath — Senior Frontend Engineer (Angular)",
+            "description": "Senior frontend engineer in Kochi, India, with 6+ years in Angular, TypeScript and NgRx. Cut rendering time by 50% and led a team of five. Open to work.",
+            "dateModified": "2026-12-28",
+            "inLanguage": "en",
+            "isPartOf": {
+              "@id": "https://allenpallath.com/#website"
+            },
+            "mainEntity": {
+              "@id": "https://allenpallath.com/#person"
+            },
+            "hasPart": [
+              {
+                "@type": "WebApplication",
+                "name": "Pixel Books",
+                "url": "https://www.pixelbooksapp.com",
+                "image": "https://allenpallath.com/assets/projects/pixel-books-home.webp",
+                "description": "A platform for buying, borrowing and reading eBooks online.",
+                "applicationCategory": "WebApplication",
+                "contributor": {
+                  "@id": "https://allenpallath.com/#person"
+                }
+              },
+              {
+                "@type": "WebApplication",
+                "name": "Flat 3D View",
+                "url": "https://allenpallath.github.io/flat-3d-view/",
+                "image": "https://allenpallath.com/assets/projects/flat-3d-dollhouse.webp",
+                "description": "A walkable, to-scale 3D model of a 2BHK flat in the browser.",
+                "applicationCategory": "WebApplication",
+                "creator": {
+                  "@id": "https://allenpallath.com/#person"
+                }
+              },
+              {
+                "@type": "WebApplication",
+                "name": "FashionFinder India",
+                "url": "https://fashion-finder-india.pages.dev/",
+                "image": "https://allenpallath.com/assets/projects/fashionfinder-results.webp",
+                "description": "One search across Indian fashion stores.",
+                "applicationCategory": "WebApplication",
+                "creator": {
+                  "@id": "https://allenpallath.com/#person"
+                }
+              },
+              {
+                "@type": "WebApplication",
+                "name": "GymTrack",
+                "url": "https://allenpallath.github.io/gym-track/",
+                "image": "https://allenpallath.com/assets/projects/gymtrack-exercises.webp",
+                "description": "Mobile-first app for planning routines and logging workouts.",
+                "applicationCategory": "WebApplication",
+                "creator": {
+                  "@id": "https://allenpallath.com/#person"
+                }
+              }
+            ]
+          },
+          {
+            "@type": "Person",
+            "@id": "https://allenpallath.com/#person",
+            "name": "Allen Thomas Pallath",
+            "url": "https://allenpallath.com/",
+            "jobTitle": "Senior Software Engineer",
+            "description": "Senior frontend engineer with 6+ years building web apps that stay fast as they grow, in Angular, TypeScript, RxJS and NgRx.",
+            "email": "mailto:allenpallath@gmail.com",
+            "telephone": "+91-9946279941",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Kochi",
+              "addressRegion": "Kerala",
+              "addressCountry": "IN"
+            },
+            "alumniOf": {
+              "@type": "CollegeOrUniversity",
+              "name": "Sahrdaya College of Engineering & Technology"
+            },
+            "knowsAbout": [
+              "Angular",
+              "TypeScript",
+              "JavaScript",
+              "RxJS",
+              "NgRx",
+              "Redux",
+              "React",
+              "Next.js",
+              "Three.js",
+              "Microfrontends",
+              "Module Federation",
+              "Monorepos",
+              "Internationalization (i18n)",
+              "Server-Side Rendering",
+              "Progressive Web Apps",
+              "Design Systems",
+              "Web Performance",
+              "REST APIs",
+              "WebSockets",
+              "JWT Authentication",
+              "Azure SSO",
+              "Node.js",
+              "Tailwind CSS",
+              "GitHub Actions",
+              "AI-Assisted Development",
+              "Claude Code",
+              "GitHub Copilot",
+              "Cursor"
+            ],
+            "sameAs": [
+              "https://github.com/allenpallath",
+              "https://www.linkedin.com/in/allenpallath"
+            ]
+          }
         ]
       }
     </script>
   </head>
-  <body class="loading">
-    <div class="loader" id="loader" role="status" aria-label="Loading">
-      <div class="loader-inner">
-        <div class="loader-badge">A</div>
-        <div class="loader-bar"><div class="loader-bar-fill"></div></div>
-        <div class="loader-status">
-          <span class="loader-pct">0</span>% — initializing
-        </div>
-      </div>
-    </div>
-
+  <body>
     <canvas id="code-bg" aria-hidden="true"></canvas>
     <div class="cursor-dot" aria-hidden="true"></div>
     <div class="cursor-ring" aria-hidden="true"></div>
@@ -146,10 +229,10 @@
         >
         <div class="nav-right">
           <nav class="nav-mini" aria-label="Primary">
-            <a href="#about">about</a>
-            <a href="#skills">skills</a>
-            <a href="#experience">work</a>
             <a href="#projects">projects</a>
+            <a href="#about">about</a>
+            <a href="#experience">work</a>
+            <a href="#skills">skills</a>
             <a href="#contact">contact</a>
           </nav>
           <a
@@ -173,17 +256,17 @@
       </div>
     </div>
 
-    <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <div class="mobile-menu" id="mobile-menu" aria-hidden="true" inert>
       <div class="mm-eyebrow">— Navigation</div>
       <nav>
-        <a href="#about"><span class="mm-num">01</span>about</a>
-        <a href="#skills"
-          ><span class="mm-num">02</span>the <span class="ser">stack</span></a
-        >
-        <a href="#experience"><span class="mm-num">03</span>experience</a>
         <a href="#projects"
-          ><span class="mm-num">04</span>selected
-          <span class="ser">work</span></a
+          ><span class="mm-num">01</span>selected
+          <span class="ser">projects</span></a
+        >
+        <a href="#about"><span class="mm-num">02</span>about</a>
+        <a href="#experience"><span class="mm-num">03</span>work</a>
+        <a href="#skills"
+          ><span class="mm-num">04</span>the <span class="ser">stack</span></a
         >
         <a href="#contact"><span class="mm-num">05</span>contact</a>
       </nav>
@@ -215,6 +298,7 @@
       </div>
     </div>
 
+    <main>
     <header class="hero">
       <div class="wrap">
         <div class="terminal">
@@ -246,37 +330,37 @@
           </div>
         </div>
 
+        <a class="open-tag" href="#contact"
+          ><span class="open-dot" aria-hidden="true"></span>Open to work</a
+        >
+
         <h1 class="split">
-          <span class="word"><span style="--d: 0s">Building</span></span>
-          <span class="word"><span style="--d: 0.05s">the</span></span>
-          <span class="word"
-            ><span style="--d: 0.1s"><i class="ser">web</i>,</span></span
-          ><br />
-          <div class="word-wrap">
-            <span class="word"><span style="--d: 0.15s">one</span></span>
-            <span class="word"><span style="--d: 0.2s">scalable</span></span
-            ><br />
-          </div>
-          <span class="word"
-            ><span style="--d: 0.25s; color: var(--lime)">component</span></span
-          >
-          <span class="word"><span style="--d: 0.3s">at</span></span>
-          <span class="word"><span style="--d: 0.35s">a</span></span>
-          <span class="word"><span style="--d: 0.4s">time.</span></span>
+          <span class="word"><span style="--d: 0s">I</span></span>
+          <span class="word"><span style="--d: 0.05s">build</span></span>
+          <span class="word"><span style="--d: 0.1s"><i class="ser">frontend</i></span></span>
+          <span class="word"><span style="--d: 0.15s">apps</span></span>
+          <span class="word"><span style="--d: 0.2s">that</span></span>
+          <span class="word"><span style="--d: 0.25s">stay</span></span>
+          <span class="word"><span style="--d: 0.3s; color: var(--lime)">fast</span></span>
+          <span class="word"><span style="--d: 0.35s">as</span></span>
+          <span class="word"><span style="--d: 0.4s">they</span></span>
+          <span class="word"><span style="--d: 0.45s">grow.</span></span>
         </h1>
 
         <p class="hero-sub">
           I'm <strong>Allen Thomas Pallath</strong>, a senior frontend engineer
-          with <strong>6+ years</strong> building scalable, high-performance web
-          apps in <strong>Angular, TypeScript, RxJS and NgRx</strong>,  shared
-          component libraries, multi-language (i18n) support, microfrontends
-          and SSR.
+          with <strong>6+ years</strong> in Angular, TypeScript, RxJS and NgRx.
+          I've <strong>cut rendering time by 50%</strong> and
+          <strong>led a team of five</strong>. Most recently I worked on
+          Brandwatch's social media management and analytics platform.
         </p>
 
         <div class="hero-meta">
           <span class="arrow">↳</span>
           <span>Based in Kochi, India</span>
         </div>
+
+        <a class="live-link hero-cta" href="#projects">See the work ↓</a>
       </div>
     </header>
 
@@ -389,6 +473,833 @@
       </div>
     </div>
 
+    <section id="projects" class="work-section">
+      <div class="wrap">
+        <div class="section-tag">Selected Work</div>
+        <h2 class="heading-xl reveal">
+          Things I've <span class="ser">put into the world</span>.
+        </h2>
+
+        <div class="projects-stack">
+          <article class="project reveal-scale">
+            <div class="project-media">
+              <div class="project-visual" aria-hidden="true">
+                <div class="browser-frame">
+                  <span class="dot"></span><span class="dot"></span
+                  ><span class="dot"></span>
+                  <span class="url">Brandwatch SMM</span>
+                </div>
+                <div class="project-mock">
+                  <div class="mock-line acc"></div>
+                  <div class="mock-line" style="width: 60%"></div>
+                  <div class="mock-line" style="width: 40%"></div>
+                  <div class="mock-grid">
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="num">— Social media management and analytics</div>
+              <h3>Brandwatch <span class="ser">SMM</span></h3>
+              <p>
+                Lets users connect and manage multiple social media accounts from one
+                dashboard, with brand monitoring, competitor analysis and audience
+                insights.
+              </p>
+              <h4 class="detail-label">What I did</h4>
+              <ul class="exp-points">
+                <li>
+                  Built Angular v22 features in a monorepo, including segment features and
+                  AI workflow features
+                </li>
+                <li>
+                  Helped migrate the app's state from Redux to NgRx
+                </li>
+                <li>
+                  Built shared components, added multi-language support and Mixpanel
+                  tracking
+                </li>
+              </ul>
+              <div class="tag-row">
+                <span>Angular v22</span>
+                <span>TypeScript</span>
+                <span>NgRx</span>
+                <span>Redux</span>
+                <span>Monorepo</span>
+                <span>i18n</span>
+                <span>Mixpanel</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project reveal-scale">
+            <div class="project-media">
+              <div class="project-visual">
+                <div class="browser-frame">
+                  <span class="dot"></span><span class="dot"></span
+                  ><span class="dot"></span>
+                  <span class="url">pixelbooksapp.com</span>
+                </div>
+                <img
+                  class="shot"
+                  src="assets/projects/pixel-books-home.webp"
+                  srcset="
+                    assets/projects/pixel-books-home-640.webp 640w,
+                    assets/projects/pixel-books-home.webp 1280w
+                  "
+                  sizes="(max-width: 800px) 88vw, 540px"
+                  width="1280"
+                  height="889"
+                  loading="lazy"
+                  decoding="async"
+                  alt="Pixel Books home page with its main banner and reader, author and title counts"
+                />
+              </div>
+              <div class="project-shots">
+                <img
+                  class="shot"
+                  src="assets/projects/pixel-books-novels.webp"
+                  srcset="
+                    assets/projects/pixel-books-novels-640.webp 640w,
+                    assets/projects/pixel-books-novels.webp 1280w
+                  "
+                  sizes="(max-width: 800px) 42vw, 260px"
+                  width="1280"
+                  height="889"
+                  loading="lazy"
+                  decoding="async"
+                  alt="Pixel Books novels list with covers and prices"
+                />
+                <img
+                  class="shot"
+                  src="assets/projects/pixel-books-book-page.webp"
+                  srcset="
+                    assets/projects/pixel-books-book-page-640.webp 640w,
+                    assets/projects/pixel-books-book-page.webp 1280w
+                  "
+                  sizes="(max-width: 800px) 42vw, 260px"
+                  width="1280"
+                  height="889"
+                  loading="lazy"
+                  decoding="async"
+                  alt="Pixel Books page for a single eBook with its price and details"
+                />
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="num">— E-commerce</div>
+              <h3>Pixel <span class="ser">Books</span></h3>
+              <p>
+                A platform for buying, borrowing and reading eBooks online, with
+                payments through Razorpay.
+              </p>
+              <h4 class="detail-label">What I did</h4>
+              <ul class="exp-points">
+                <li>
+                  Built the app with Angular Universal: server-side rendering, hydration
+                  and SEO for each book
+                </li>
+                <li>
+                  Built the in-browser EPUB reader on epub.js, with multi-colour
+                  highlighting, underline, bold and a custom interface
+                </li>
+              </ul>
+              <div class="tag-row">
+                <span>Angular v17</span>
+                <span>SSR</span>
+                <span>Tailwind</span>
+                <span>Firebase</span>
+                <span>RxJS</span>
+                <span>Razorpay</span>
+              </div>
+              <div class="project-links">
+                <a
+                  href="https://www.pixelbooksapp.com"
+                  target="_blank"
+                  rel="noopener"
+                  class="live-link"
+                  aria-label="Visit live site: Pixel Books"
+                  >Visit live site →</a
+                >
+              </div>
+            </div>
+          </article>
+
+          <article class="project reveal-scale">
+            <div class="project-media">
+              <div class="project-visual" aria-hidden="true">
+                <div class="browser-frame">
+                  <span class="dot"></span><span class="dot"></span
+                  ><span class="dot"></span>
+                  <span class="url">Lab Information System</span>
+                </div>
+                <div class="project-mock">
+                  <div class="mock-line acc-2"></div>
+                  <div class="mock-line" style="width: 55%"></div>
+                  <div class="mock-line" style="width: 80%"></div>
+                  <div class="mock-grid">
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="num">— Healthcare</div>
+              <h3>Lab <span class="ser">Information</span> System</h3>
+              <p>
+                A web platform for diagnostic labs to manage orders and samples, lab
+                reports and analytics.
+              </p>
+              <h4 class="detail-label">What I did</h4>
+              <ul class="exp-points">
+                <li>
+                  Worked on the web app in a microfrontend architecture with Module
+                  Federation
+                </li>
+                <li>
+                  Used NgRx for state
+                </li>
+                <li>
+                  Built graphs, analytics and lab report screens
+                </li>
+              </ul>
+              <div class="tag-row">
+                <span>Angular</span>
+                <span>Microfrontends</span>
+                <span>Module Federation</span>
+                <span>NgRx</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project reveal-scale">
+            <div class="project-media">
+              <div class="project-visual">
+                <div class="browser-frame">
+                  <span class="dot"></span><span class="dot"></span
+                  ><span class="dot"></span>
+                  <span class="url">allenpallath.github.io/flat-3d-view</span>
+                </div>
+                <img
+                  class="shot"
+                  src="assets/projects/flat-3d-dollhouse.webp"
+                  srcset="
+                    assets/projects/flat-3d-dollhouse-640.webp 640w,
+                    assets/projects/flat-3d-dollhouse.webp 1280w
+                  "
+                  sizes="(max-width: 800px) 88vw, 540px"
+                  width="1280"
+                  height="889"
+                  loading="lazy"
+                  decoding="async"
+                  alt="Flat 3D View dollhouse mode showing the furnished flat from above without its ceilings"
+                />
+              </div>
+              <div class="project-shots">
+                <img
+                  class="shot"
+                  src="assets/projects/flat-3d-walk.webp"
+                  srcset="
+                    assets/projects/flat-3d-walk-640.webp 640w,
+                    assets/projects/flat-3d-walk.webp 1280w
+                  "
+                  sizes="(max-width: 800px) 42vw, 260px"
+                  width="1280"
+                  height="889"
+                  loading="lazy"
+                  decoding="async"
+                  alt="Flat 3D View walk mode in the hall, looking at the TV wall and balcony"
+                />
+                <img
+                  class="shot"
+                  src="assets/projects/flat-3d-plan.webp"
+                  srcset="
+                    assets/projects/flat-3d-plan-640.webp 640w,
+                    assets/projects/flat-3d-plan.webp 1280w
+                  "
+                  sizes="(max-width: 800px) 42vw, 260px"
+                  width="1280"
+                  height="889"
+                  loading="lazy"
+                  decoding="async"
+                  alt="Flat 3D View floor plan mode showing every room from directly above"
+                />
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="num">— Interactive 3D</div>
+              <h3>Flat <span class="ser">3D</span> View</h3>
+              <p>
+                A walkable, to-scale 3D model of a 2BHK flat in the browser, for
+                planning furniture, electrical points and TV placement before interiors
+                begin.
+              </p>
+              <h4 class="detail-label">What I did</h4>
+              <ul class="exp-points">
+                <li>
+                  Built walk, dollhouse and floor plan views
+                </li>
+                <li>
+                  Added furniture and electrical planning tools, with the electrical
+                  points exportable as a CSV
+                </li>
+                <li>
+                  Built with Claude Code
+                </li>
+              </ul>
+              <div class="tag-row">
+                <span>React</span>
+                <span>TypeScript</span>
+                <span>Three.js</span>
+              </div>
+              <div class="project-links">
+                <a
+                  href="https://allenpallath.github.io/flat-3d-view/"
+                  target="_blank"
+                  rel="noopener"
+                  class="live-link"
+                  aria-label="Visit live site: Flat 3D View"
+                  >Visit live site →</a
+                >
+                <a
+                  href="https://github.com/allenpallath/flat-3d-view"
+                  target="_blank"
+                  rel="noopener"
+                  class="live-link"
+                  aria-label="GitHub: Flat 3D View"
+                  >GitHub →</a
+                >
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="projects-stack" id="more-projects">
+          <article class="project reveal-scale">
+            <div class="project-media">
+              <div class="project-visual">
+                <div class="browser-frame">
+                  <span class="dot"></span><span class="dot"></span
+                  ><span class="dot"></span>
+                  <span class="url">fashion-finder-india.pages.dev</span>
+                </div>
+                <img
+                  class="shot"
+                  src="assets/projects/fashionfinder-results.webp"
+                  srcset="
+                    assets/projects/fashionfinder-results-640.webp 640w,
+                    assets/projects/fashionfinder-results.webp 1280w
+                  "
+                  sizes="(max-width: 800px) 88vw, 540px"
+                  width="1280"
+                  height="889"
+                  loading="lazy"
+                  decoding="async"
+                  alt="FashionFinder results showing eight anarkali kurtas with photo, price and store"
+                />
+              </div>
+              <div class="project-shots">
+                <img
+                  class="shot"
+                  src="assets/projects/fashionfinder-search.webp"
+                  srcset="
+                    assets/projects/fashionfinder-search-640.webp 640w,
+                    assets/projects/fashionfinder-search.webp 1280w
+                  "
+                  sizes="(max-width: 800px) 42vw, 260px"
+                  width="1280"
+                  height="889"
+                  loading="lazy"
+                  decoding="async"
+                  alt="FashionFinder search form with dress type, colour, occasion and price"
+                />
+                <img
+                  class="shot"
+                  src="assets/projects/fashionfinder-wishlist.webp"
+                  srcset="
+                    assets/projects/fashionfinder-wishlist-640.webp 640w,
+                    assets/projects/fashionfinder-wishlist.webp 1280w
+                  "
+                  sizes="(max-width: 800px) 42vw, 260px"
+                  width="1280"
+                  height="889"
+                  loading="lazy"
+                  decoding="async"
+                  alt="FashionFinder wishlist with saved products"
+                />
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="num">— Full stack product search</div>
+              <h3>Fashion<span class="ser">Finder</span> India</h3>
+              <p>
+                One search across Indian fashion stores by dress type, colour, occasion
+                and price.
+              </p>
+              <h4 class="detail-label">What I did</h4>
+              <ul class="exp-points">
+                <li>
+                  Built the Angular app and its own Node.js API, hosted on Cloudflare
+                </li>
+                <li>
+                  Added listing comparison and a wishlist, with store links looked up only
+                  when needed
+                </li>
+              </ul>
+              <div class="tag-row">
+                <span>Angular v21</span>
+                <span>Node.js</span>
+                <span>Cloudflare</span>
+                <span>REST API</span>
+                <span>GitHub Actions</span>
+              </div>
+              <div class="project-links">
+                <a
+                  href="https://fashion-finder-india.pages.dev/"
+                  target="_blank"
+                  rel="noopener"
+                  class="live-link"
+                  aria-label="Visit live site: FashionFinder India"
+                  >Visit live site →</a
+                >
+                <a
+                  href="https://github.com/allenpallath/fashion-finder-india"
+                  target="_blank"
+                  rel="noopener"
+                  class="live-link"
+                  aria-label="GitHub: FashionFinder India"
+                  >GitHub →</a
+                >
+              </div>
+            </div>
+          </article>
+
+          <article class="project reveal-scale">
+            <div class="project-media">
+              <div class="phone-row" role="group" aria-label="GymTrack screens">
+                <img
+                  class="shot"
+                  src="assets/projects/gymtrack-routine.webp"
+                  srcset="
+                    assets/projects/gymtrack-routine-320.webp 320w,
+                    assets/projects/gymtrack-routine.webp 485w
+                  "
+                  sizes="(max-width: 800px) 55vw, 200px"
+                  width="485"
+                  height="980"
+                  loading="lazy"
+                  decoding="async"
+                  alt="GymTrack routine editor with sets, reps, weights and a progression rule"
+                />
+                <img
+                  class="shot"
+                  src="assets/projects/gymtrack-live-session.webp"
+                  srcset="
+                    assets/projects/gymtrack-live-session-320.webp 320w,
+                    assets/projects/gymtrack-live-session.webp 485w
+                  "
+                  sizes="(max-width: 800px) 55vw, 200px"
+                  width="485"
+                  height="980"
+                  loading="lazy"
+                  decoding="async"
+                  alt="GymTrack live workout with ticked sets, a suggested weight increase and a rest timer"
+                />
+                <img
+                  class="shot"
+                  src="assets/projects/gymtrack-exercise-guide.webp"
+                  srcset="
+                    assets/projects/gymtrack-exercise-guide-320.webp 320w,
+                    assets/projects/gymtrack-exercise-guide.webp 485w
+                  "
+                  sizes="(max-width: 800px) 55vw, 200px"
+                  width="485"
+                  height="980"
+                  loading="lazy"
+                  decoding="async"
+                  alt="GymTrack exercise guide for the barbell squat with the muscles it works"
+                />
+              </div>
+              <div class="project-shots">
+                <img
+                  class="shot"
+                  src="assets/projects/gymtrack-records.webp"
+                  srcset="
+                    assets/projects/gymtrack-records-320.webp 320w,
+                    assets/projects/gymtrack-records.webp 485w
+                  "
+                  sizes="(max-width: 800px) 42vw, 260px"
+                  width="485"
+                  height="337"
+                  loading="lazy"
+                  decoding="async"
+                  alt="GymTrack workout summary showing two new personal records"
+                />
+                <img
+                  class="shot"
+                  src="assets/projects/gymtrack-exercises.webp"
+                  srcset="
+                    assets/projects/gymtrack-exercises-640.webp 640w,
+                    assets/projects/gymtrack-exercises.webp 800w
+                  "
+                  sizes="(max-width: 800px) 42vw, 260px"
+                  width="800"
+                  height="556"
+                  loading="lazy"
+                  decoding="async"
+                  alt="GymTrack exercise library with search and filters"
+                />
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="num">— Workout tracker</div>
+              <h3>Gym<span class="ser">Track</span></h3>
+              <p>
+                Mobile-first app for planning routines, logging live sessions and
+                tracking progress, with 870+ exercises.
+              </p>
+              <h4 class="detail-label">What I did</h4>
+              <ul class="exp-points">
+                <li>
+                  Built the frontend, with data kept on the device in IndexedDB
+                </li>
+                <li>
+                  Put data access behind one layer so a backend can be added. The backend
+                  is being planned now
+                </li>
+              </ul>
+              <div class="tag-row">
+                <span>Angular v21</span>
+                <span>TypeScript</span>
+                <span>IndexedDB</span>
+                <span>Tailwind</span>
+                <span>Chart.js</span>
+              </div>
+              <div class="project-links">
+                <a
+                  href="https://allenpallath.github.io/gym-track/"
+                  target="_blank"
+                  rel="noopener"
+                  class="live-link"
+                  aria-label="Visit live site: GymTrack"
+                  >Visit live site →</a
+                >
+                <a
+                  href="https://github.com/allenpallath/gym-track"
+                  target="_blank"
+                  rel="noopener"
+                  class="live-link"
+                  aria-label="GitHub: GymTrack"
+                  >GitHub →</a
+                >
+                <span class="project-status">● In development</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project reveal-scale">
+            <div class="project-media">
+              <div class="project-visual" aria-hidden="true">
+                <div class="browser-frame">
+                  <span class="dot"></span><span class="dot"></span
+                  ><span class="dot"></span>
+                  <span class="url">Service Request Suite</span>
+                </div>
+                <div class="project-mock">
+                  <div class="mock-line acc"></div>
+                  <div class="mock-line" style="width: 70%"></div>
+                  <div class="mock-line" style="width: 50%"></div>
+                  <div class="mock-line" style="width: 80%"></div>
+                  <div class="mock-grid">
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="num">— Enterprise</div>
+              <h3>Service <span class="ser">Request</span> Suite</h3>
+              <p>
+                A suite of apps for creating and tracking service requests.
+              </p>
+              <h4 class="detail-label">What I did</h4>
+              <ul class="exp-points">
+                <li>
+                  Worked on the service request app in a microfrontend architecture
+                </li>
+                <li>
+                  Worked on a console app that creates the dynamic forms used in service
+                  requests
+                </li>
+                <li>
+                  Worked on a library of common components shared across the suite
+                </li>
+              </ul>
+              <div class="tag-row">
+                <span>Angular v20</span>
+                <span>TypeScript</span>
+                <span>Microfrontends</span>
+                <span>Tailwind</span>
+                <span>RxJS</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project reveal-scale">
+            <div class="project-media">
+              <div class="project-visual" aria-hidden="true">
+                <div class="browser-frame">
+                  <span class="dot"></span><span class="dot"></span
+                  ><span class="dot"></span>
+                  <span class="url">DNA Sample Dashboard</span>
+                </div>
+                <div class="project-mock">
+                  <div class="mock-line acc-2"></div>
+                  <div class="mock-line" style="width: 65%"></div>
+                  <div class="mock-line" style="width: 45%"></div>
+                  <div class="mock-grid">
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="num">— Healthcare</div>
+              <h3>DNA Sample <span class="ser">Dashboard</span></h3>
+              <p>
+                A dashboard for managing incoming DNA samples and seeing the status of
+                each one.
+              </p>
+              <h4 class="detail-label">What I did</h4>
+              <ul class="exp-points">
+                <li>
+                  Built pages for the different types of DNA sample
+                </li>
+                <li>
+                  Built reactive forms and file uploads
+                </li>
+                <li>
+                  Added sign-in with Azure SSO
+                </li>
+              </ul>
+              <div class="tag-row">
+                <span>Angular</span>
+                <span>Reactive Forms</span>
+                <span>Azure SSO</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project reveal-scale">
+            <div class="project-media">
+              <div class="project-visual" aria-hidden="true">
+                <div class="browser-frame">
+                  <span class="dot"></span><span class="dot"></span
+                  ><span class="dot"></span>
+                  <span class="url">Knottfar</span>
+                </div>
+                <div class="project-mock">
+                  <div class="mock-line acc"></div>
+                  <div class="mock-line" style="width: 60%"></div>
+                  <div class="mock-line" style="width: 35%"></div>
+                  <div class="mock-grid">
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="num">— Events marketplace</div>
+              <h3><span class="ser">Knott</span>far</h3>
+              <p>
+                An event planning app and vendor marketplace based in Dubai. Users
+                create an event, find and message vendors, and track progress.
+              </p>
+              <h4 class="detail-label">What I did</h4>
+              <ul class="exp-points">
+                <li>
+                  Built it as an Angular PWA, with server-rendered public pages for SEO
+                </li>
+                <li>
+                  Built event creation, vendor search and messaging, and progress tracking
+                </li>
+                <li>
+                  Added image and video uploads and Google login
+                </li>
+              </ul>
+              <div class="tag-row">
+                <span>Angular</span>
+                <span>PWA</span>
+                <span>SSR</span>
+                <span>Bootstrap</span>
+                <span>REST APIs</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project reveal-scale">
+            <div class="project-media">
+              <div class="project-visual" aria-hidden="true">
+                <div class="browser-frame">
+                  <span class="dot"></span><span class="dot"></span
+                  ><span class="dot"></span>
+                  <span class="url">Guardian HealthLink</span>
+                </div>
+                <div class="project-mock">
+                  <div class="mock-line acc-2"></div>
+                  <div class="mock-line" style="width: 55%"></div>
+                  <div class="mock-line" style="width: 75%"></div>
+                  <div class="mock-grid">
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="num">— Telehealth</div>
+              <h3>Guardian <span class="ser">HealthLink</span></h3>
+              <p>
+                A telehealth platform for booking virtual appointments and holding
+                secure video consultations between patients and doctors.
+              </p>
+              <div class="tag-row">
+                <span>Angular</span>
+                <span>Tailwind</span>
+                <span>RxJS</span>
+                <span>WebRTC</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project reveal-scale">
+            <div class="project-media">
+              <div class="project-visual" aria-hidden="true">
+                <div class="browser-frame">
+                  <span class="dot"></span><span class="dot"></span
+                  ><span class="dot"></span>
+                  <span class="url">Vidyajalakam</span>
+                </div>
+                <div class="project-mock">
+                  <div class="mock-line acc"></div>
+                  <div class="mock-line" style="width: 80%"></div>
+                  <div class="mock-line" style="width: 50%"></div>
+                  <div class="mock-grid">
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="num">— Non-profit</div>
+              <h3><span class="ser">Vidyajalakam</span></h3>
+              <p>
+                A non-profit project that gives laptops and other devices to students in
+                Kerala who can't afford them.
+              </p>
+              <h4 class="detail-label">What I did</h4>
+              <ul class="exp-points">
+                <li>
+                  Built the React web app from scratch to manage the device inventory
+                </li>
+                <li>
+                  Built forms to add devices and change their status
+                </li>
+                <li>
+                  Built a listing page with pagination
+                </li>
+              </ul>
+              <div class="tag-row">
+                <span>React</span>
+                <span>Forms</span>
+                <span>Pagination</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project reveal-scale">
+            <div class="project-media">
+              <div class="project-visual" aria-hidden="true">
+                <div class="browser-frame">
+                  <span class="dot"></span><span class="dot"></span
+                  ><span class="dot"></span>
+                  <span class="url">EPUB Reader for Angular</span>
+                </div>
+                <div class="project-mock">
+                  <div class="mock-line acc-2"></div>
+                  <div class="mock-line" style="width: 90%"></div>
+                  <div class="mock-line" style="width: 85%"></div>
+                  <div class="mock-line" style="width: 70%"></div>
+                  <div class="mock-line" style="width: 88%"></div>
+                  <div class="mock-grid">
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="num">— Public package</div>
+              <h3>EPUB Reader <span class="ser">for Angular</span></h3>
+              <p>
+                A public package for adding an EPUB eBook reader to Angular apps. React
+                support is planned.
+              </p>
+              <div class="tag-row">
+                <span>Angular</span>
+                <span>TypeScript</span>
+              </div>
+              <div class="project-links">
+                <span class="project-status">● In development</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Hidden until the script collapses the list above -->
+        <button
+          type="button"
+          class="resume-btn more-btn"
+          id="more-btn"
+          aria-controls="more-projects"
+          aria-expanded="true"
+          hidden
+        >
+          Show fewer
+        </button>
+      </div>
+    </section>
+
     <section id="about" class="work-section">
       <div class="wrap">
         <div class="section-tag">About</div>
@@ -421,19 +1332,19 @@
 
         <div class="stats-strip stagger">
           <div class="stat-cell">
-            <div class="counter-num" data-count="6">0</div>
+            <div class="counter-num" data-count="6">6</div>
             <div class="label">Years building</div>
           </div>
           <div class="stat-cell">
-            <div class="counter-num" data-count="15">0</div>
+            <div class="counter-num" data-count="15">15</div>
             <div class="label">Projects shipped</div>
           </div>
           <div class="stat-cell">
-            <div class="counter-num" data-count="50">0</div>
-            <div class="label">% Performance gains</div>
+            <div class="counter-num" data-count="50">50</div>
+            <div class="label">% Faster rendering</div>
           </div>
           <div class="stat-cell">
-            <div class="counter-num" data-count="30">0</div>
+            <div class="counter-num" data-count="30">30</div>
             <div class="label">% Faster reviews</div>
           </div>
         </div>
@@ -459,117 +1370,6 @@
           <div class="fact-row">
             <span class="k">Latest role</span
             ><span class="v">Senior Software Engineer @ Brandwatch</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="skills" class="work-section">
-      <div class="wrap">
-        <div class="section-tag">The Stack</div>
-        <h2 class="heading-xl reveal">
-          Tools that <span class="ser">earn their keep</span>.
-        </h2>
-
-        <div class="skills-list stagger">
-          <div class="skill-row" style="--w: 96%">
-            <span class="num">/01</span>
-            <span class="name">Angular <span class="ser">v8–22</span></span>
-            <div class="tags">
-              <span>SPA</span><span>SSR</span><span>Microfrontends</span
-              ><span>Monorepo</span><span>i18n</span><span>PWA</span>
-            </div>
-            <div class="bar-wrap"><div class="bar"></div></div>
-          </div>
-          <div class="skill-row" style="--w: 88%">
-            <span class="num">/02</span>
-            <span class="name">React + <span class="ser">Next.js</span></span>
-            <div class="tags">
-              <span>Hooks</span><span>SSR/SSG</span><span>App Router</span>
-            </div>
-            <div class="bar-wrap"><div class="bar"></div></div>
-          </div>
-          <div class="skill-row" style="--w: 92%">
-            <span class="num">/03</span>
-            <span class="name">TypeScript</span>
-            <div class="tags">
-              <span>Generics</span><span>Type-safe APIs</span>
-            </div>
-            <div class="bar-wrap"><div class="bar"></div></div>
-          </div>
-          <div class="skill-row" style="--w: 90%">
-            <span class="num">/04</span>
-            <span class="name">RxJS &amp; <span class="ser">NgRx</span></span>
-            <div class="tags">
-              <span>Reactive streams</span><span>State management</span
-              ><span>Redux</span>
-            </div>
-            <div class="bar-wrap"><div class="bar"></div></div>
-          </div>
-          <div class="skill-row" style="--w: 100%">
-            <span class="num">/05</span>
-            <span class="name"><span class="ser"></span>AI Assisted Development</span>
-            <div class="tags">
-              <span>Claude Code</span><span>GitHub Co-pilot</span
-              ><span>Cursor</span><span>ChatGPT</span><span>Antigravity</span>
-            </div>
-            <div class="bar-wrap"><div class="bar"></div></div>
-          </div>
-          <div class="skill-row" style="--w: 85%">
-            <span class="num">/06</span>
-            <span class="name">Tailwind &amp; UI Systems</span>
-            <div class="tags">
-              <span>SCSS</span><span>Bootstrap</span><span>PrimeNG</span
-              ><span>Design systems</span><span>Figma</span>
-            </div>
-            <div class="bar-wrap"><div class="bar"></div></div>
-          </div>
-          <div class="skill-row" style="--w: 80%">
-            <span class="num">/07</span>
-            <span class="name"
-              ><span class="ser">Performance</span> &amp; SEO</span
-            >
-            <div class="tags">
-              <span>Lighthouse</span><span>Core Web Vitals</span
-              ><span>Lazy loading</span>
-            </div>
-            <div class="bar-wrap"><div class="bar"></div></div>
-          </div>
-          <div class="skill-row" style="--w: 82%">
-            <span class="num">/08</span>
-            <span class="name">Testing, CI/CD &amp; Tooling</span>
-            <div class="tags">
-              <span>Unit testing</span><span>GitHub Actions</span
-              ><span>Azure</span><span>ESLint</span><span>Prettier</span>
-            </div>
-            <div class="bar-wrap"><div class="bar"></div></div>
-          </div>
-          <div class="skill-row" style="--w: 86%">
-            <span class="num">/09</span>
-            <span class="name"><span class="ser">Integrations</span> &amp; Auth</span>
-            <div class="tags">
-              <span>REST APIs</span><span>WebSockets</span><span>JWT</span
-              ><span>Azure SSO</span><span>Razorpay</span>
-            </div>
-            <div class="bar-wrap"><div class="bar"></div></div>
-          </div>
-          <div class="skill-row" style="--w: 72%">
-            <span class="num">/10</span>
-            <span class="name">Backend &amp; Data</span>
-            <div class="tags">
-              <span>Node.js</span><span>Cloudflare Functions</span
-              ><span>Firebase</span><span>IndexedDB</span>
-            </div>
-            <div class="bar-wrap"><div class="bar"></div></div>
-          </div>
-          <div class="skill-row" style="--w: 78%">
-            <span class="num">/11</span>
-            <span class="name"><span class="ser">Leading</span> teams</span>
-            <div class="tags">
-              <span>Code reviews</span><span>Architecture</span
-              ><span>Mentorship</span>
-            </div>
-            <div class="bar-wrap"><div class="bar"></div></div>
           </div>
         </div>
       </div>
@@ -708,387 +1508,112 @@
       </div>
     </section>
 
-    <section id="projects" class="work-section">
+    <section id="skills" class="work-section">
       <div class="wrap">
-        <div class="section-tag">Selected Work</div>
+        <div class="section-tag">The Stack</div>
         <h2 class="heading-xl reveal">
-          Things I've <span class="ser">put into the world</span>.
+          Tools that <span class="ser">earn their keep</span>.
         </h2>
 
-        <div class="projects-stack">
-          <div class="project reveal-scale">
-            <div class="project-visual">
-              <div class="browser-frame">
-                <span class="dot"></span><span class="dot"></span
-                ><span class="dot"></span>
-                <span class="url">fashion-finder-india.pages.dev</span>
-              </div>
-              <div class="project-mock">
-                <div class="mock-line acc"></div>
-                <div class="mock-line" style="width: 80%"></div>
-                <div class="mock-grid">
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                </div>
-              </div>
+        <div class="skills-list stagger">
+          <div class="skill-row" style="--w: 96%">
+            <span class="num">/01</span>
+            <span class="name">Angular <span class="ser">v8–22</span></span>
+            <div class="tags">
+              <span>SPA</span><span>SSR</span><span>Microfrontends</span
+              ><span>Monorepo</span><span>i18n</span><span>PWA</span>
             </div>
-            <div class="project-info">
-              <div class="num">— Full Stack Product Search</div>
-              <h3>Fashion<span class="ser">Finder</span> India</h3>
-              <div class="tag-row">
-                <span>Angular v21</span><span>Node.js</span
-                ><span>Cloudflare</span><span>REST API</span
-                ><span>GitHub Actions</span>
-              </div>
-              <p>
-                One search across Indian fashion stores — Myntra, AJIO, Flipkart,
-                Amazon and Nykaa Fashion. Compare real listings, save items to a
-                wishlist and open the product on the store's own page. An Angular
-                app with its own Node.js API, hosted on Cloudflare.
-              </p>
-              <div class="project-links">
-                <a
-                  href="https://fashion-finder-india.pages.dev/"
-                  target="_blank"
-                  rel="noopener"
-                  class="live-link"
-                  >Visit live site →</a
-                >
-                <a
-                  href="https://github.com/allenpallath/fashion-finder-india"
-                  target="_blank"
-                  rel="noopener"
-                  class="live-link"
-                  >GitHub →</a
-                >
-              </div>
-            </div>
+            <div class="bar-wrap"><div class="bar"></div></div>
           </div>
-
-          <div class="project reveal-scale">
-            <div class="project-visual">
-              <div class="browser-frame">
-                <span class="dot"></span><span class="dot"></span
-                ><span class="dot"></span>
-                <span class="url">allenpallath.github.io/flat-3d-view</span>
-              </div>
-              <div class="project-mock">
-                <div class="mock-line acc-2"></div>
-                <div class="mock-line" style="width: 45%"></div>
-                <div class="mock-grid">
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                </div>
-                <div
-                  class="mock-line"
-                  style="width: 65%; margin-top: 8px"
-                ></div>
-              </div>
+          <div class="skill-row" style="--w: 88%">
+            <span class="num">/02</span>
+            <span class="name">React + <span class="ser">Next.js</span></span>
+            <div class="tags">
+              <span>Hooks</span><span>SSR/SSG</span><span>App Router</span>
             </div>
-            <div class="project-info">
-              <div class="num">— Interactive 3D</div>
-              <h3>Flat <span class="ser">3D</span> View</h3>
-              <div class="tag-row">
-                <span>React</span><span>TypeScript</span><span>Three.js</span
-                ><span>Claude Code</span>
-              </div>
-              <p>
-                A walkable, to-scale 3D model of a 2BHK flat in the browser, with
-                walk, dollhouse and floor-plan views — helping a buyer plan
-                furniture, electrical points and TV placement before interiors
-                begin.
-              </p>
-              <div class="project-links">
-                <a
-                  href="https://allenpallath.github.io/flat-3d-view/"
-                  target="_blank"
-                  rel="noopener"
-                  class="live-link"
-                  >Visit live site →</a
-                >
-                <a
-                  href="https://github.com/allenpallath/flat-3d-view"
-                  target="_blank"
-                  rel="noopener"
-                  class="live-link"
-                  >GitHub →</a
-                >
-              </div>
-            </div>
+            <div class="bar-wrap"><div class="bar"></div></div>
           </div>
-
-          <div class="project reveal-scale">
-            <div class="project-visual">
-              <div class="browser-frame">
-                <span class="dot"></span><span class="dot"></span
-                ><span class="dot"></span>
-                <span class="url">brandwatch.com</span>
-              </div>
-              <div class="project-mock">
-                <div class="mock-line acc"></div>
-                <div class="mock-line" style="width: 60%"></div>
-                <div class="mock-line" style="width: 40%"></div>
-                <div class="mock-grid">
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                </div>
-              </div>
+          <div class="skill-row" style="--w: 92%">
+            <span class="num">/03</span>
+            <span class="name">TypeScript</span>
+            <div class="tags">
+              <span>Generics</span><span>Type-safe APIs</span>
             </div>
-            <div class="project-info">
-              <div class="num">— Social Media Management</div>
-              <h3>Brandwatch <span class="ser">SMM</span></h3>
-              <div class="tag-row">
-                <span>Angular v22</span><span>TypeScript</span><span>NgRx</span
-                ><span>Redux</span><span>REST APIs</span>
-              </div>
-              <p>
-                Lets users connect and manage multiple social media accounts from
-                one dashboard, with brand monitoring, competitor analysis and
-                insights into engagement and audience trends.
-              </p>
-            </div>
+            <div class="bar-wrap"><div class="bar"></div></div>
           </div>
-
-          <div class="project reveal-scale">
-            <div class="project-visual">
-              <div class="browser-frame">
-                <span class="dot"></span><span class="dot"></span
-                ><span class="dot"></span>
-                <span class="url">pixelbooksapp.com</span>
-              </div>
-              <div class="project-mock">
-                <div class="mock-line acc"></div>
-                <div class="mock-line" style="width: 70%"></div>
-                <div class="mock-line" style="width: 50%"></div>
-                <div class="mock-grid">
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                </div>
-              </div>
+          <div class="skill-row" style="--w: 90%">
+            <span class="num">/04</span>
+            <span class="name">RxJS &amp; <span class="ser">NgRx</span></span>
+            <div class="tags">
+              <span>Reactive streams</span><span>State management</span
+              ><span>Redux</span>
             </div>
-            <div class="project-info">
-              <div class="num">— E-commerce</div>
-              <h3>Pixel <span class="ser">Books</span></h3>
-              <div class="tag-row">
-                <span>Angular v17</span><span>SSR</span><span>Tailwind</span
-                ><span>Firebase</span><span>RxJS</span><span>Razorpay</span>
-              </div>
-              <p>
-                SSR-powered platform for buying, borrowing and reading eBooks
-                online, with secure purchases through Razorpay and snappy first
-                paint.
-              </p>
-              <a
-                href="https://www.pixelbooksapp.com"
-                target="_blank"
-                rel="noopener"
-                class="live-link"
-                >Visit live site →</a
-              >
-            </div>
+            <div class="bar-wrap"><div class="bar"></div></div>
           </div>
-
-          <div class="project reveal-scale">
-            <div class="project-visual">
-              <div class="browser-frame">
-                <span class="dot"></span><span class="dot"></span
-                ><span class="dot"></span>
-                <span class="url">knottfar.com</span>
-              </div>
-              <div class="project-mock">
-                <div class="mock-line acc"></div>
-                <div class="mock-line" style="width: 60%"></div>
-                <div class="mock-grid">
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                </div>
-                <div
-                  class="mock-line"
-                  style="width: 35%; margin-top: 8px"
-                ></div>
-              </div>
+          <div class="skill-row" style="--w: 100%">
+            <span class="num">/05</span>
+            <span class="name"><span class="ser"></span>AI Assisted Development</span>
+            <div class="tags">
+              <span>Claude Code</span><span>GitHub Co-pilot</span
+              ><span>Cursor</span><span>ChatGPT</span><span>Antigravity</span>
             </div>
-            <div class="project-info">
-              <div class="num">— PWA Events</div>
-              <h3><span class="ser">Knott</span>far</h3>
-              <div class="tag-row">
-                <span>Angular</span><span>Bootstrap</span><span>PWA</span
-                ><span>REST APIs</span>
-              </div>
-              <p>
-                Progressive web app for weddings, receptions, and parties —
-                vendor booking with direct client–provider chat, installable
-                from the browser.
-              </p>
-              <a
-                href="https://www.knottfar.com"
-                target="_blank"
-                rel="noopener"
-                class="live-link"
-                >Visit live site →</a
-              >
-            </div>
+            <div class="bar-wrap"><div class="bar"></div></div>
           </div>
-
-          <div class="project reveal-scale">
-            <div class="project-visual">
-              <div class="browser-frame">
-                <span class="dot"></span><span class="dot"></span
-                ><span class="dot"></span>
-                <span class="url">gym-track</span>
-              </div>
-              <div class="project-mock">
-                <div class="mock-line acc"></div>
-                <div class="mock-line" style="width: 55%"></div>
-                <div class="mock-line" style="width: 85%"></div>
-                <div class="mock-grid">
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                </div>
-              </div>
+          <div class="skill-row" style="--w: 85%">
+            <span class="num">/06</span>
+            <span class="name">Tailwind &amp; UI Systems</span>
+            <div class="tags">
+              <span>SCSS</span><span>Bootstrap</span><span>PrimeNG</span
+              ><span>Design systems</span><span>Figma</span>
             </div>
-            <div class="project-info">
-              <div class="num">— Workout Tracker</div>
-              <h3>Gym<span class="ser">Track</span></h3>
-              <div class="tag-row">
-                <span>Angular v21</span><span>TypeScript</span
-                ><span>IndexedDB</span><span>Tailwind</span
-                ><span>Chart.js</span>
-              </div>
-              <p>
-                Mobile-first app for planning workout routines and logging live
-                sessions with a rest timer. Tracks progress through a calendar,
-                charts and personal records, with a searchable library of 870+
-                exercises.
-              </p>
-              <a
-                href="https://github.com/allenpallath/gym-track"
-                target="_blank"
-                rel="noopener"
-                class="live-link"
-                >GitHub →</a
-              >
-            </div>
+            <div class="bar-wrap"><div class="bar"></div></div>
           </div>
-
-          <div class="project reveal-scale">
-            <div class="project-visual">
-              <div class="browser-frame">
-                <span class="dot"></span><span class="dot"></span
-                ><span class="dot"></span>
-                <span class="url">npm · epub-reader</span>
-              </div>
-              <div class="project-mock">
-                <div class="mock-line acc-2"></div>
-                <div class="mock-line" style="width: 90%"></div>
-                <div class="mock-line" style="width: 85%"></div>
-                <div class="mock-line" style="width: 70%"></div>
-                <div class="mock-line" style="width: 88%"></div>
-              </div>
+          <div class="skill-row" style="--w: 80%">
+            <span class="num">/07</span>
+            <span class="name"
+              ><span class="ser">Performance</span> &amp; SEO</span
+            >
+            <div class="tags">
+              <span>Lighthouse</span><span>Core Web Vitals</span
+              ><span>Lazy loading</span>
             </div>
-            <div class="project-info">
-              <div class="num">— Public Package</div>
-              <h3>EPUB Reader <span class="ser">for Angular</span></h3>
-              <div class="tag-row">
-                <span>Angular</span><span>TypeScript</span><span>Open source</span>
-              </div>
-              <p>
-                A public package for adding an EPUB eBook reader to Angular
-                applications.
-              </p>
-              <span class="project-status">● In development</span>
-            </div>
+            <div class="bar-wrap"><div class="bar"></div></div>
           </div>
-
-          <div class="project reveal-scale">
-            <div class="project-visual">
-              <div class="browser-frame">
-                <span class="dot"></span><span class="dot"></span
-                ><span class="dot"></span>
-                <span class="url">teledoc.app</span>
-              </div>
-              <div class="project-mock">
-                <div class="mock-line acc-2"></div>
-                <div class="mock-line" style="width: 55%"></div>
-                <div class="mock-grid">
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                </div>
-                <div
-                  class="mock-line"
-                  style="width: 75%; margin-top: 8px"
-                ></div>
-              </div>
+          <div class="skill-row" style="--w: 82%">
+            <span class="num">/08</span>
+            <span class="name">Testing, CI/CD &amp; Tooling</span>
+            <div class="tags">
+              <span>Unit testing</span><span>GitHub Actions</span
+              ><span>Azure</span><span>ESLint</span><span>Prettier</span>
             </div>
-            <div class="project-info">
-              <div class="num">— Healthcare</div>
-              <h3>Tele<span class="ser">Doc</span></h3>
-              <div class="tag-row">
-                <span>Angular</span><span>Tailwind</span><span>RxJS</span
-                ><span>WebRTC</span>
-              </div>
-              <p>
-                Telehealth platform for booking virtual appointments and
-                conducting secure video consultations between doctors and
-                patients.
-              </p>
-            </div>
+            <div class="bar-wrap"><div class="bar"></div></div>
           </div>
-
-          <div class="project reveal-scale">
-            <div class="project-visual">
-              <div class="browser-frame">
-                <span class="dot"></span><span class="dot"></span
-                ><span class="dot"></span>
-                <span class="url">service-request.app</span>
-              </div>
-              <div class="project-mock">
-                <div class="mock-line acc"></div>
-                <div class="mock-line" style="width: 70%"></div>
-                <div class="mock-line" style="width: 50%"></div>
-                <div class="mock-line" style="width: 80%"></div>
-                <div class="mock-grid">
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                </div>
-              </div>
+          <div class="skill-row" style="--w: 86%">
+            <span class="num">/09</span>
+            <span class="name"><span class="ser">Integrations</span> &amp; Auth</span>
+            <div class="tags">
+              <span>REST APIs</span><span>WebSockets</span><span>JWT</span
+              ><span>Azure SSO</span><span>Razorpay</span>
             </div>
-            <div class="project-info">
-              <div class="num">— Enterprise</div>
-              <h3>Service <span class="ser">Request</span></h3>
-              <div class="tag-row">
-                <span>Angular v20</span><span>TypeScript</span
-                ><span>Tailwind</span><span>RxJS</span>
-              </div>
-              <p>
-                <strong>Enterprise web app</strong> that lets users request and
-                manage service submissions with a workflow that scales across
-                business units.
-              </p>
+            <div class="bar-wrap"><div class="bar"></div></div>
+          </div>
+          <div class="skill-row" style="--w: 72%">
+            <span class="num">/10</span>
+            <span class="name">Backend &amp; Data</span>
+            <div class="tags">
+              <span>Node.js</span><span>Cloudflare Functions</span
+              ><span>Firebase</span><span>IndexedDB</span>
             </div>
+            <div class="bar-wrap"><div class="bar"></div></div>
+          </div>
+          <div class="skill-row" style="--w: 78%">
+            <span class="num">/11</span>
+            <span class="name"><span class="ser">Leading</span> teams</span>
+            <div class="tags">
+              <span>Code reviews</span><span>Architecture</span
+              ><span>Mentorship</span>
+            </div>
+            <div class="bar-wrap"><div class="bar"></div></div>
           </div>
         </div>
       </div>
@@ -1121,6 +1646,8 @@
         </div>
       </div>
     </section>
+
+    </main>
 
     <footer>
       <div class="wrap">

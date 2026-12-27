@@ -18,43 +18,6 @@ function animateValue({ from = 0, to, duration = 1000, ease = t => t, onUpdate, 
 const easeOutCubic = t => 1 - Math.pow(1 - t, 3);
 
 /* ============================================================
-   Page loader — fades out once the page finishes loading
-   ============================================================ */
-(function initLoader() {
-  const loader = $('#loader');
-  if (!loader) return;
-  const pctEl = $('.loader-pct', loader);
-  const MIN_DISPLAY = 1500; // keep the loader up for at least 1.5s
-  const started = performance.now();
-  let pct = 0;
-  let finished = false;
-
-  // Creep the counter toward 90% (setInterval keeps ticking even in background tabs)
-  const ticker = setInterval(() => {
-    pct = Math.min(pct + Math.random() * 9, 90);
-    if (pctEl) pctEl.textContent = Math.floor(pct);
-  }, 120);
-
-  function finish() {
-    if (finished) return;
-    finished = true;
-    clearInterval(ticker);
-    if (pctEl) pctEl.textContent = '100';
-    loader.classList.add('done');
-    document.body.classList.remove('loading');
-    const remove = () => loader.remove();
-    loader.addEventListener('transitionend', remove, { once: true });
-    setTimeout(remove, 900); // fallback if transitionend doesn't fire
-  }
-
-  window.addEventListener('load', () => {
-    setTimeout(finish, Math.max(0, MIN_DISPLAY - (performance.now() - started)));
-  });
-  // Safety net: never let the loader trap the page
-  setTimeout(finish, 5000);
-})();
-
-/* ============================================================
    Custom cursor
    ============================================================ */
 const dot = $('.cursor-dot');
@@ -93,12 +56,16 @@ function setMenu(open) {
   document.body.classList.toggle('menu-locked', open);
   menuBtn.setAttribute('aria-expanded', open);
   mobileMenu.setAttribute('aria-hidden', !open);
+  mobileMenu.inert = !open; // keep closed links out of the tab order
 }
 
 menuBtn.addEventListener('click', () => setMenu(!mobileMenu.classList.contains('open')));
 $$('a', mobileMenu).forEach(a => a.addEventListener('click', () => setMenu(false)));
 document.addEventListener('keydown', e => {
-  if (e.key === 'Escape' && mobileMenu.classList.contains('open')) setMenu(false);
+  if (e.key === 'Escape' && mobileMenu.classList.contains('open')) {
+    setMenu(false);
+    menuBtn.focus();
+  }
 });
 
 /* ============================================================
@@ -247,7 +214,7 @@ const io = new IntersectionObserver(entries => {
 $$('.reveal, .reveal-left, .reveal-right, .reveal-scale, .stagger, .split, .skill-row').forEach(el => io.observe(el));
 
 function animateCount(el) {
-  if (el.dataset.done) return;
+  if (el.dataset.done || prefersReducedMotion) return; // the HTML already holds the real value
   el.dataset.done = '1';
   animateValue({
     to: parseFloat(el.dataset.count),
@@ -269,6 +236,33 @@ visuals.forEach(v => {
 });
 
 /* ============================================================
+   Show more projects
+   Without this script the full list stays visible and the button hidden
+   ============================================================ */
+const moreBtn = $('#more-btn');
+const moreProjects = $('#more-projects');
+
+function setMoreProjects(open) {
+  moreProjects.hidden = !open;
+  moreBtn.setAttribute('aria-expanded', open);
+  moreBtn.textContent = open ? 'Show fewer' : `Show ${moreProjects.children.length} more projects`;
+}
+
+moreBtn.hidden = false;
+setMoreProjects(false);
+moreBtn.addEventListener('click', () => {
+  const open = moreProjects.hidden;
+  setMoreProjects(open);
+  if (open) {
+    const first = moreProjects.firstElementChild;
+    first.tabIndex = -1;
+    first.focus({ preventScroll: true });
+  } else {
+    moreBtn.scrollIntoView({ block: 'center', behavior: 'instant' });
+  }
+});
+
+/* ============================================================
    Smooth scroll for anchor links
    ============================================================ */
 $$('a[href^="#"]').forEach(a => {
@@ -276,7 +270,7 @@ $$('a[href^="#"]').forEach(a => {
     const id = a.getAttribute('href');
     if (id.length > 1) {
       const t = $(id);
-      if (t) { e.preventDefault(); t.scrollIntoView({ behavior: 'smooth' }); }
+      if (t) { e.preventDefault(); t.scrollIntoView({ behavior: prefersReducedMotion ? 'auto' : 'smooth' }); }
     }
   });
 });
