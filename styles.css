@@ -787,6 +787,11 @@ section.work-section {
 .fact-row .v {
   color: var(--text);
 }
+@media (max-width: 600px) {
+  .fact-row {
+    grid-template-columns: 96px 1fr;
+  }
+}
 
 /* ============================================================
    SKILLS
@@ -1491,6 +1496,7 @@ footer .wrap {
 .stat-cell {
   display: grid;
   justify-content: center;
+  align-content: start;
 }
 .stat-cell .label {
   font-family: var(--mono);
@@ -1499,6 +1505,7 @@ footer .wrap {
   text-transform: uppercase;
   letter-spacing: 0.15em;
   margin-top: 8px;
+  text-align: center;
 }
 
 /* ============================================================
