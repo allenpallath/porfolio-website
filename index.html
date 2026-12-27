@@ -5,15 +5,15 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
 
     <!-- Primary SEO -->
-    <title>Allen Thomas Pallath — Senior Software Engineer</title>
+    <title>Allen Thomas Pallath — Senior Frontend Engineer (Angular)</title>
     <meta
       name="description"
-      content="Allen Thomas Pallath — Senior Frontend Engineer with 6+ years building scalable Angular apps in TypeScript, RxJS & NgRx. Microfrontends, i18n, SSR & performance."
+      content="Senior frontend engineer in Kochi, India, with 6+ years in Angular, TypeScript and NgRx. Cut rendering time by 50% and led a team of five. Open to work."
     />
     <meta name="author" content="Allen Thomas Pallath" />
     <meta
       name="keywords"
-      content="Allen Thomas Pallath, Senior Software Engineer, Senior Frontend Engineer, Angular Developer, Angular v22, TypeScript, RxJS, NgRx, React, Next.js, microfrontends, monorepo, i18n, SSR, web performance, REST APIs, JWT, Node.js, Claude Code, GitHub Copilot, Cursor, AI-assisted development, Kochi, Kerala"
+      content="Allen Thomas Pallath, Senior Frontend Engineer, Senior Software Engineer, Angular Developer, Angular v22, TypeScript, RxJS, NgRx, React, Next.js, Three.js, microfrontends, Module Federation, monorepo, i18n, Angular SSR, web performance, frontend developer Kochi, Kerala, India, open to work"
     />
     <meta name="robots" content="index, follow, max-image-preview:large" />
 
@@ -28,11 +28,11 @@
     <meta property="og:site_name" content="Allen Thomas Pallath" />
     <meta
       property="og:title"
-      content="Allen Thomas Pallath — Senior Software Engineer"
+      content="Allen Thomas Pallath — Senior Frontend Engineer (Angular)"
     />
     <meta
       property="og:description"
-      content="Senior Frontend Engineer with 6+ years building scalable, high-performance Angular apps — shared component libraries, i18n, microfrontends and SSR."
+      content="I build frontend apps that stay fast as they grow. 6+ years in Angular, TypeScript, RxJS and NgRx. See my projects. Open to work."
     />
     <meta property="og:url" content="https://allenpallath.com/" />
     <meta property="og:locale" content="en_US" />
@@ -48,15 +48,19 @@
     <meta name="twitter:card" content="summary_large_image" />
     <meta
       name="twitter:title"
-      content="Allen Thomas Pallath — Senior Software Engineer"
+      content="Allen Thomas Pallath — Senior Frontend Engineer (Angular)"
     />
     <meta
       name="twitter:description"
-      content="Senior Frontend Engineer with 6+ years building scalable, high-performance Angular apps — shared component libraries, i18n, microfrontends and SSR."
+      content="I build frontend apps that stay fast as they grow. 6+ years in Angular, TypeScript, RxJS and NgRx. See my projects. Open to work."
     />
     <meta
       name="twitter:image"
       content="https://allenpallath.com/og-image.png"
+    />
+    <meta
+      name="twitter:image:alt"
+      content="Allen Thomas Pallath — Senior Software Engineer"
     />
 
     <meta name="theme-color" content="#c1ff48" />
@@ -82,58 +86,133 @@
       </style>
     </noscript>
 
-    <!-- Structured data: Person (rich results) -->
+    <!-- Structured data: the site, this profile page, Allen and his public projects -->
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "Person",
-        "name": "Allen Thomas Pallath",
-        "url": "https://allenpallath.com/",
-        "jobTitle": "Senior Software Engineer",
-        "description": "Senior frontend engineer with 6+ years building scalable, high-performance web applications in Angular, TypeScript, RxJS and NgRx.",
-        "email": "mailto:allenpallath@gmail.com",
-        "telephone": "+91-9946279941",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Kochi",
-          "addressRegion": "Kerala",
-          "addressCountry": "IN"
-        },
-        "alumniOf": {
-          "@type": "CollegeOrUniversity",
-          "name": "Sahrdaya College of Engineering & Technology"
-        },
-        "knowsAbout": [
-          "Angular",
-          "TypeScript",
-          "JavaScript",
-          "RxJS",
-          "NgRx",
-          "Redux",
-          "React",
-          "Next.js",
-          "Microfrontends",
-          "Monorepos",
-          "Internationalization (i18n)",
-          "Server-Side Rendering",
-          "Progressive Web Apps",
-          "Design Systems",
-          "Web Performance",
-          "REST APIs",
-          "WebSockets",
-          "JWT Authentication",
-          "Azure SSO",
-          "Node.js",
-          "Tailwind CSS",
-          "GitHub Actions",
-          "AI-Assisted Development",
-          "Claude Code",
-          "GitHub Copilot",
-          "Cursor"
-        ],
-        "sameAs": [
-          "https://github.com/allenpallath",
-          "https://www.linkedin.com/in/allenpallath"
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://allenpallath.com/#website",
+            "url": "https://allenpallath.com/",
+            "name": "Allen Thomas Pallath",
+            "inLanguage": "en"
+          },
+          {
+            "@type": "ProfilePage",
+            "@id": "https://allenpallath.com/#page",
+            "url": "https://allenpallath.com/",
+            "name": "Allen Thomas Pallath — Senior Frontend Engineer (Angular)",
+            "description": "Senior frontend engineer in Kochi, India, with 6+ years in Angular, TypeScript and NgRx. Cut rendering time by 50% and led a team of five. Open to work.",
+            "dateModified": "2026-12-28",
+            "inLanguage": "en",
+            "isPartOf": {
+              "@id": "https://allenpallath.com/#website"
+            },
+            "mainEntity": {
+              "@id": "https://allenpallath.com/#person"
+            },
+            "hasPart": [
+              {
+                "@type": "WebApplication",
+                "name": "Pixel Books",
+                "url": "https://www.pixelbooksapp.com",
+                "image": "https://allenpallath.com/assets/projects/pixel-books-home.webp",
+                "description": "A platform for buying, borrowing and reading eBooks online.",
+                "applicationCategory": "WebApplication",
+                "contributor": {
+                  "@id": "https://allenpallath.com/#person"
+                }
+              },
+              {
+                "@type": "WebApplication",
+                "name": "Flat 3D View",
+                "url": "https://allenpallath.github.io/flat-3d-view/",
+                "image": "https://allenpallath.com/assets/projects/flat-3d-dollhouse.webp",
+                "description": "A walkable, to-scale 3D model of a 2BHK flat in the browser.",
+                "applicationCategory": "WebApplication",
+                "creator": {
+                  "@id": "https://allenpallath.com/#person"
+                }
+              },
+              {
+                "@type": "WebApplication",
+                "name": "FashionFinder India",
+                "url": "https://fashion-finder-india.pages.dev/",
+                "image": "https://allenpallath.com/assets/projects/fashionfinder-results.webp",
+                "description": "One search across Indian fashion stores.",
+                "applicationCategory": "WebApplication",
+                "creator": {
+                  "@id": "https://allenpallath.com/#person"
+                }
+              },
+              {
+                "@type": "WebApplication",
+                "name": "GymTrack",
+                "url": "https://allenpallath.github.io/gym-track/",
+                "image": "https://allenpallath.com/assets/projects/gymtrack-exercises.webp",
+                "description": "Mobile-first app for planning routines and logging workouts.",
+                "applicationCategory": "WebApplication",
+                "creator": {
+                  "@id": "https://allenpallath.com/#person"
+                }
+              }
+            ]
+          },
+          {
+            "@type": "Person",
+            "@id": "https://allenpallath.com/#person",
+            "name": "Allen Thomas Pallath",
+            "url": "https://allenpallath.com/",
+            "jobTitle": "Senior Software Engineer",
+            "description": "Senior frontend engineer with 6+ years building web apps that stay fast as they grow, in Angular, TypeScript, RxJS and NgRx.",
+            "email": "mailto:allenpallath@gmail.com",
+            "telephone": "+91-9946279941",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Kochi",
+              "addressRegion": "Kerala",
+              "addressCountry": "IN"
+            },
+            "alumniOf": {
+              "@type": "CollegeOrUniversity",
+              "name": "Sahrdaya College of Engineering & Technology"
+            },
+            "knowsAbout": [
+              "Angular",
+              "TypeScript",
+              "JavaScript",
+              "RxJS",
+              "NgRx",
+              "Redux",
+              "React",
+              "Next.js",
+              "Three.js",
+              "Microfrontends",
+              "Module Federation",
+              "Monorepos",
+              "Internationalization (i18n)",
+              "Server-Side Rendering",
+              "Progressive Web Apps",
+              "Design Systems",
+              "Web Performance",
+              "REST APIs",
+              "WebSockets",
+              "JWT Authentication",
+              "Azure SSO",
+              "Node.js",
+              "Tailwind CSS",
+              "GitHub Actions",
+              "AI-Assisted Development",
+              "Claude Code",
+              "GitHub Copilot",
+              "Cursor"
+            ],
+            "sameAs": [
+              "https://github.com/allenpallath",
+              "https://www.linkedin.com/in/allenpallath"
+            ]
+          }
         ]
       }
     </script>
@@ -219,6 +298,7 @@
       </div>
     </div>
 
+    <main>
     <header class="hero">
       <div class="wrap">
         <div class="terminal">
@@ -1566,6 +1646,8 @@
         </div>
       </div>
     </section>
+
+    </main>
 
     <footer>
       <div class="wrap">
