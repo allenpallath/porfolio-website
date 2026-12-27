@@ -245,7 +245,7 @@ const moreProjects = $('#more-projects');
 function setMoreProjects(open) {
   moreProjects.hidden = !open;
   moreBtn.setAttribute('aria-expanded', open);
-  moreBtn.textContent = open ? 'Show fewer' : `Show ${moreProjects.children.length} more projects`;
+  moreBtn.textContent = open ? 'Show fewer' : `Show ${moreProjects.children.length} more, with live demos`;
 }
 
 moreBtn.hidden = false;
@@ -260,6 +260,31 @@ moreBtn.addEventListener('click', () => {
   } else {
     moreBtn.scrollIntoView({ block: 'center', behavior: 'instant' });
   }
+});
+
+/* ============================================================
+   Show details: on phones, project cards list two points until opened
+   The CSS hides the button and shows every point above 600px
+   ============================================================ */
+$$('.project .exp-points').forEach((list, i) => {
+  if (list.children.length <= 2) return;
+  const name = $('h3', list.closest('.project')).textContent;
+  const btn = document.createElement('button');
+  list.id = `project-points-${i + 1}`;
+  btn.type = 'button';
+  btn.className = 'details-btn';
+  btn.setAttribute('aria-controls', list.id);
+
+  function setDetails(open) {
+    list.classList.toggle('is-short', !open);
+    btn.setAttribute('aria-expanded', open);
+    btn.textContent = open ? 'Show less' : 'Show details';
+    btn.setAttribute('aria-label', `${btn.textContent}: ${name}`);
+  }
+
+  setDetails(false);
+  btn.addEventListener('click', () => setDetails(list.classList.contains('is-short')));
+  list.after(btn);
 });
 
 /* ============================================================
