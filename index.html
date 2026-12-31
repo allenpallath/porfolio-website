@@ -32,11 +32,12 @@
     />
     <meta
       property="og:description"
-      content="I build frontend apps that stay fast as they grow. 6+ years in Angular, TypeScript, RxJS and NgRx. See my projects. Open to work."
+      content="I build web apps that stay fast as they grow. 6+ years in Angular, TypeScript, RxJS and NgRx. See my projects. Open to work."
     />
     <meta property="og:url" content="https://allenpallath.com/" />
     <meta property="og:locale" content="en_US" />
-    <meta property="og:image" content="https://allenpallath.com/og-image.png" />
+    <meta property="og:image" content="https://allenpallath.com/og-image.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta
@@ -52,11 +53,11 @@
     />
     <meta
       name="twitter:description"
-      content="I build frontend apps that stay fast as they grow. 6+ years in Angular, TypeScript, RxJS and NgRx. See my projects. Open to work."
+      content="I build web apps that stay fast as they grow. 6+ years in Angular, TypeScript, RxJS and NgRx. See my projects. Open to work."
     />
     <meta
       name="twitter:image"
-      content="https://allenpallath.com/og-image.png"
+      content="https://allenpallath.com/og-image.jpg"
     />
     <meta
       name="twitter:image:alt"
@@ -67,7 +68,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;600&family=Instrument+Serif:ital@0;1&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
@@ -77,11 +78,37 @@
         .reveal,
         .reveal-left,
         .reveal-right,
-        .reveal-scale,
         .stagger > *,
         .split .word > span {
           opacity: 1;
           transform: none;
+        }
+        /* Without the script the projects become a plain list with their details */
+        .topbar.at-top {
+          background: rgba(12, 12, 13, 0.8);
+        }
+        .projects-row {
+          display: block;
+        }
+        .project {
+          display: block;
+          width: auto;
+          margin-bottom: 12px;
+          max-width: none;
+          height: auto;
+        }
+        .project-thumb {
+          margin: 16px 0;
+        }
+        .project-detail {
+          display: block;
+        }
+        .project-kind,
+        .project-main,
+        .is-art .project-main,
+        .project-go,
+        .projects-ctl {
+          display: none;
         }
       </style>
     </noscript>
@@ -104,7 +131,7 @@
             "url": "https://allenpallath.com/",
             "name": "Allen Thomas Pallath — Senior Frontend Engineer (Angular)",
             "description": "Senior frontend engineer in Kochi, India, with 6+ years in Angular, TypeScript and NgRx. Cut rendering time by 50% and led a team of five. Open to work.",
-            "dateModified": "2026-12-28",
+            "dateModified": "2026-12-31T14:29:59+05:30",
             "inLanguage": "en",
             "isPartOf": {
               "@id": "https://allenpallath.com/#website"
@@ -119,7 +146,7 @@
                 "url": "https://www.pixelbooksapp.com",
                 "image": "https://allenpallath.com/assets/projects/pixel-books-home.webp",
                 "description": "A platform for buying, borrowing and reading eBooks online.",
-                "applicationCategory": "WebApplication",
+                "applicationCategory": "ShoppingApplication",
                 "contributor": {
                   "@id": "https://allenpallath.com/#person"
                 }
@@ -130,7 +157,7 @@
                 "url": "https://allenpallath.github.io/flat-3d-view/",
                 "image": "https://allenpallath.com/assets/projects/flat-3d-dollhouse.webp",
                 "description": "A walkable, to-scale 3D model of a 2BHK flat in the browser.",
-                "applicationCategory": "WebApplication",
+                "applicationCategory": "DesignApplication",
                 "creator": {
                   "@id": "https://allenpallath.com/#person"
                 }
@@ -141,7 +168,7 @@
                 "url": "https://fashion-finder-india.pages.dev/",
                 "image": "https://allenpallath.com/assets/projects/fashionfinder-results.webp",
                 "description": "One search across Indian fashion stores.",
-                "applicationCategory": "WebApplication",
+                "applicationCategory": "ShoppingApplication",
                 "creator": {
                   "@id": "https://allenpallath.com/#person"
                 }
@@ -150,9 +177,22 @@
                 "@type": "WebApplication",
                 "name": "GymTrack",
                 "url": "https://allenpallath.github.io/gym-track/",
-                "image": "https://allenpallath.com/assets/projects/gymtrack-exercises.webp",
+                "image": "https://allenpallath.com/assets/projects/gymtrack-card.webp",
                 "description": "Mobile-first app for planning routines and logging workouts.",
-                "applicationCategory": "WebApplication",
+                "applicationCategory": "HealthApplication",
+                "creator": {
+                  "@id": "https://allenpallath.com/#person"
+                }
+              },
+              {
+                "@type": "SoftwareSourceCode",
+                "name": "EPUB Reader for Angular",
+                "url": "https://www.npmjs.com/package/ngx-epub-reader",
+                "codeRepository": "https://github.com/allenpallath/ngx-epub-reader",
+                "image": "https://allenpallath.com/assets/projects/epub-reader-card.webp",
+                "description": "An open source package that adds an EPUB eBook reader to Angular apps.",
+                "programmingLanguage": "TypeScript",
+                "license": "https://opensource.org/license/mit",
                 "creator": {
                   "@id": "https://allenpallath.com/#person"
                 }
@@ -222,7 +262,7 @@
     <div class="cursor-dot" aria-hidden="true"></div>
     <div class="cursor-ring" aria-hidden="true"></div>
 
-    <div class="topbar">
+    <div class="topbar at-top">
       <div class="wrap">
         <a class="logo" href="#" aria-label="Allen Thomas Pallath — home"
           >~/allenpallath</a
@@ -237,7 +277,7 @@
           </nav>
           <a
             class="resume-btn"
-            href="https://drive.google.com/uc?export=download&amp;id=1yx52eaTIVXFxUMIjCzMYB-STCiC0s8Mv"
+            href="https://drive.google.com/uc?export=download&amp;id=1C2QjvlaSygdxIf7SVfsHqcK5HhJ24imR"
             target="_blank"
             rel="noopener noreferrer"
             download="Allen_Thomas_Pallath_Resume.pdf"
@@ -250,7 +290,7 @@
             aria-label="Toggle menu"
             aria-expanded="false"
           >
-            <span></span><span></span><span></span>
+            <span></span><span></span>
           </button>
         </div>
       </div>
@@ -273,7 +313,7 @@
       <div class="mm-footer">
         <a
           class="resume-btn mm-resume"
-          href="https://drive.google.com/uc?export=download&amp;id=1yx52eaTIVXFxUMIjCzMYB-STCiC0s8Mv"
+          href="https://drive.google.com/uc?export=download&amp;id=1C2QjvlaSygdxIf7SVfsHqcK5HhJ24imR"
           target="_blank"
           rel="noopener noreferrer"
           download="Allen_Thomas_Pallath_Resume.pdf"
@@ -300,209 +340,194 @@
 
     <main>
     <header class="hero">
+      <span class="hero-word" aria-hidden="true">Allen</span>
       <div class="wrap">
-        <div class="terminal">
-          <div class="terminal-bar">
-            <span class="dot r"></span>
-            <span class="dot y"></span>
-            <span class="dot g"></span>
-            <span class="file">~ allen.dev — zsh</span>
-          </div>
-          <div class="term-line">
-            <span class="prompt">$</span><span class="out">whoami</span>
-          </div>
-          <div class="term-line">
-            <span class="out"
-              >→ allen_thomas_pallath
-              <span class="com">// senior software engineer</span></span
-            >
-          </div>
-          <div class="term-line">
-            <span class="prompt">$</span
-            ><span class="out">cat profile.<span class="key">json</span></span>
-          </div>
-          <div class="term-line">
-            <span class="out"
-              >{ <span class="key">"role"</span>:
-              <span class="str">"senior swe"</span>,
-              <span class="key">"yoe"</span>: <span class="str">6</span> }</span
-            >
-          </div>
-        </div>
-
-        <a class="open-tag" href="#contact"
-          ><span class="open-dot" aria-hidden="true"></span>Open to work</a
-        >
-
         <h1 class="split">
-          <span class="word"><span style="--d: 0s">I</span></span>
-          <span class="word"><span style="--d: 0.05s">build</span></span>
-          <span class="word"><span style="--d: 0.1s"><i class="ser">frontend</i></span></span>
-          <span class="word"><span style="--d: 0.15s">apps</span></span>
-          <span class="word"><span style="--d: 0.2s">that</span></span>
-          <span class="word"><span style="--d: 0.25s">stay</span></span>
-          <span class="word"><span style="--d: 0.3s; color: var(--lime)">fast</span></span>
-          <span class="word"><span style="--d: 0.35s">as</span></span>
-          <span class="word"><span style="--d: 0.4s">they</span></span>
-          <span class="word"><span style="--d: 0.45s">grow.</span></span>
+          <span class="word"><span style="--d: 0s">Allen</span></span>
+          <span class="word"><span style="--d: 0.08s">Thomas</span></span>
+          <span class="word"
+            ><span style="--d: 0.16s"><i class="ser">Pallath</i></span></span
+          >
         </h1>
-
-        <p class="hero-sub">
-          I'm <strong>Allen Thomas Pallath</strong>, a senior frontend engineer
-          with <strong>6+ years</strong> in Angular, TypeScript, RxJS and NgRx.
-          I've <strong>cut rendering time by 50%</strong> and
-          <strong>led a team of five</strong>. Most recently I worked on
-          Brandwatch's social media management and analytics platform.
-        </p>
-
-        <div class="hero-meta">
-          <span class="arrow">↳</span>
-          <span>Based in Kochi, India</span>
+        <ul class="hero-tags" role="list">
+          <li>15 projects shipped</li>
+          <li>6+ years of Angular</li>
+          <li>Led a team of five</li>
+          <li>Cares about the small things</li>
+          <li>Open source on npm</li>
+          <li>Based in Kochi</li>
+          <li>50% faster rendering</li>
+          <li>Microfrontends</li>
+          <li>Builds with AI tools</li>
+        </ul>
+        <div class="hero-foot">
+          <p class="hero-sub">
+            Senior software engineer building web apps that stay fast as they
+            grow.
+          </p>
+          <div class="hero-contact">
+            <a class="open-tag" href="#contact"
+              ><span class="open-dot" aria-hidden="true"></span>Open to work</a
+            >
+            <a
+              class="hero-icon is-light"
+              href="mailto:allenpallath@gmail.com"
+              aria-label="Email Allen"
+              ><svg
+                width="20"
+                height="16"
+                viewBox="0 0 20 16"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M1.5 1.5h17v13h-17zM1.5 2.5 10 9l8.5-6.5" /></svg
+            ></a>
+            <a class="hero-icon" href="tel:+919946279941" aria-label="Call Allen"
+              ><svg
+                width="19"
+                height="19"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path
+                  d="M21.5 16.6v3a2 2 0 0 1-2.2 2A19.5 19.5 0 0 1 2.4 4.7a2 2 0 0 1 2-2.2h3a2 2 0 0 1 2 1.7c.13.95.36 1.87.7 2.75a2 2 0 0 1-.46 2.1L8.4 10.3a15.6 15.6 0 0 0 5.3 5.3l1.26-1.25a2 2 0 0 1 2.1-.45c.88.33 1.8.57 2.75.7a2 2 0 0 1 1.7 2z"
+                /></svg
+            ></a>
+          </div>
         </div>
-
-        <a class="live-link hero-cta" href="#projects">See the work ↓</a>
       </div>
     </header>
 
-    <div class="marquee" aria-hidden="true">
-      <div class="marquee-track" id="mq">
-        <span class="marquee-item">Angular</span
-        ><span class="marquee-dot"></span>
-        <span class="marquee-item alt">TypeScript</span
-        ><span class="marquee-dot"></span>
-        <span class="marquee-item">RxJS</span
-        ><span class="marquee-dot"></span>
-        <span class="marquee-item alt">NgRx</span
-        ><span class="marquee-dot"></span>
-        <span class="marquee-item">Redux</span
-        ><span class="marquee-dot"></span>
-        <span class="marquee-item alt">Microfrontends</span
-        ><span class="marquee-dot"></span>
-        <span class="marquee-item">Module Federation</span
-        ><span class="marquee-dot"></span>
-        <span class="marquee-item alt">Monorepo</span
-        ><span class="marquee-dot"></span>
-        <span class="marquee-item">i18n</span
-        ><span class="marquee-dot"></span>
-        <span class="marquee-item alt">SSR</span
-        ><span class="marquee-dot"></span>
-        <span class="marquee-item">PWA</span
-        ><span class="marquee-dot"></span>
-        <span class="marquee-item alt">React</span
-        ><span class="marquee-dot"></span>
-        <span class="marquee-item">Next.js</span
-        ><span class="marquee-dot"></span>
-        <span class="marquee-item alt">Tailwind</span
-        ><span class="marquee-dot"></span>
-        <span class="marquee-item">Node.js</span
-        ><span class="marquee-dot"></span>
-        <span class="marquee-item alt">REST APIs</span
-        ><span class="marquee-dot"></span>
-        <span class="marquee-item">WebSockets</span
-        ><span class="marquee-dot"></span>
-        <span class="marquee-item alt">Azure</span
-        ><span class="marquee-dot"></span>
-        <span class="marquee-item">GitHub Actions</span
-        ><span class="marquee-dot"></span>
-        <span class="marquee-item alt">Git</span
-        ><span class="marquee-dot"></span>
-        <span class="marquee-item">Figma</span
-        ><span class="marquee-dot"></span>
-        <span class="marquee-item alt">Claude Code</span
-        ><span class="marquee-dot"></span>
-        <span class="marquee-item">GitHub Copilot</span
-        ><span class="marquee-dot"></span>
-        <span class="marquee-item alt">Cursor</span
-        ><span class="marquee-dot"></span>
-        <span class="marquee-item">ChatGPT</span
-        ><span class="marquee-dot"></span>
-        <span class="marquee-item alt">Antigravity</span
-        ><span class="marquee-dot"></span>
-        <span class="marquee-item">Angular</span
-        ><span class="marquee-dot"></span>
-        <span class="marquee-item alt">TypeScript</span
-        ><span class="marquee-dot"></span>
-        <span class="marquee-item">RxJS</span
-        ><span class="marquee-dot"></span>
-        <span class="marquee-item alt">NgRx</span
-        ><span class="marquee-dot"></span>
-        <span class="marquee-item">Redux</span
-        ><span class="marquee-dot"></span>
-        <span class="marquee-item alt">Microfrontends</span
-        ><span class="marquee-dot"></span>
-        <span class="marquee-item">Module Federation</span
-        ><span class="marquee-dot"></span>
-        <span class="marquee-item alt">Monorepo</span
-        ><span class="marquee-dot"></span>
-        <span class="marquee-item">i18n</span
-        ><span class="marquee-dot"></span>
-        <span class="marquee-item alt">SSR</span
-        ><span class="marquee-dot"></span>
-        <span class="marquee-item">PWA</span
-        ><span class="marquee-dot"></span>
-        <span class="marquee-item alt">React</span
-        ><span class="marquee-dot"></span>
-        <span class="marquee-item">Next.js</span
-        ><span class="marquee-dot"></span>
-        <span class="marquee-item alt">Tailwind</span
-        ><span class="marquee-dot"></span>
-        <span class="marquee-item">Node.js</span
-        ><span class="marquee-dot"></span>
-        <span class="marquee-item alt">REST APIs</span
-        ><span class="marquee-dot"></span>
-        <span class="marquee-item">WebSockets</span
-        ><span class="marquee-dot"></span>
-        <span class="marquee-item alt">Azure</span
-        ><span class="marquee-dot"></span>
-        <span class="marquee-item">GitHub Actions</span
-        ><span class="marquee-dot"></span>
-        <span class="marquee-item alt">Git</span
-        ><span class="marquee-dot"></span>
-        <span class="marquee-item">Figma</span
-        ><span class="marquee-dot"></span>
-        <span class="marquee-item alt">Claude Code</span
-        ><span class="marquee-dot"></span>
-        <span class="marquee-item">GitHub Copilot</span
-        ><span class="marquee-dot"></span>
-        <span class="marquee-item alt">Cursor</span
-        ><span class="marquee-dot"></span>
-        <span class="marquee-item">ChatGPT</span
-        ><span class="marquee-dot"></span>
-        <span class="marquee-item alt">Antigravity</span
-        ><span class="marquee-dot"></span>
-      </div>
-    </div>
-
-    <section id="projects" class="work-section">
-      <div class="wrap">
-        <div class="section-tag">Selected Work</div>
+    <section id="projects" class="work-section projects">
+      <div class="projects-head">
         <h2 class="heading-xl reveal">
           Things I've <span class="ser">put into the world</span>.
         </h2>
-
-        <div class="projects-stack">
-          <article class="project reveal-scale">
+      </div>
+      <div class="projects-ctl">
+        <span class="round-count" id="projects-count">1 of 11</span
+        ><button
+          type="button"
+          class="round-btn"
+          id="projects-prev"
+          aria-label="Previous projects"
+          disabled
+        >
+          <svg
+            width="20"
+            height="20"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M19 12H5M11 6l-6 6 6 6" />
+          </svg></button
+        ><button
+          type="button"
+          class="round-btn is-lime"
+          id="projects-next"
+          aria-label="Next projects"
+        >
+          <svg
+            width="20"
+            height="20"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M5 12h14M13 6l6 6-6 6" />
+          </svg>
+        </button>
+      </div>
+      <ul class="projects-row reveal" id="projects-row" role="list">
+        <li class="project">
+          <div class="project-top">
+            <h3>Pixel <span class="ser">Books</span></h3>
+            <span class="project-go" aria-hidden="true"
+              ><svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M7 17 17 7M8 7h9v9" /></svg
+            ></span>
+          </div>
+          <div class="project-thumb is-shot">
+            <img
+              src="assets/projects/pixel-books-home.webp"
+              srcset="
+                assets/projects/pixel-books-home-640.webp  640w,
+                assets/projects/pixel-books-home.webp     1280w
+              "
+              sizes="(max-width: 899px) 272px, 328px"
+              width="1280"
+              height="889"
+              loading="lazy"
+              decoding="async"
+              alt=""
+            />
+          </div>
+          <p class="project-line">
+            Buy, borrow and read eBooks online, with a reader built into the
+            site.
+          </p>
+          <div class="project-foot"><span>E-commerce</span></div>
+          <div class="project-detail">
+            <div class="project-kind"><span>E-commerce</span></div>
             <div class="project-head">
-              <h3>Pixel <span class="ser">Books</span></h3>
-              <div class="project-type">
-                <span class="num">— E-commerce</span>
+              <div class="project-links">
+                <a
+                  class="project-link"
+                  href="https://www.pixelbooksapp.com"
+                  target="_blank"
+                  rel="noopener"
+                  aria-label="Visit live site: Pixel Books"
+                  >Visit live site
+                  <svg
+                    width="16"
+                    height="16"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M7 17 17 7M8 7h9v9" /></svg
+                ></a>
               </div>
             </div>
             <div class="project-media">
-              <div class="project-visual">
-                <div class="browser-frame">
-                  <span class="dot"></span><span class="dot"></span
-                  ><span class="dot"></span>
-                  <span class="url">pixelbooksapp.com</span>
-                </div>
+              <div class="project-main is-shot">
                 <img
-                  class="shot"
                   src="assets/projects/pixel-books-home.webp"
                   srcset="
-                    assets/projects/pixel-books-home-640.webp 640w,
-                    assets/projects/pixel-books-home.webp 1280w
+                    assets/projects/pixel-books-home-640.webp  640w,
+                    assets/projects/pixel-books-home.webp     1280w
                   "
-                  sizes="(max-width: 800px) 88vw, 540px"
+                  sizes="(max-width: 899px) 90vw, 560px"
                   width="1280"
                   height="889"
                   loading="lazy"
@@ -510,29 +535,26 @@
                   alt="Pixel Books home page with its main banner and reader, author and title counts"
                 />
               </div>
-              <div class="project-shots">
+              <div class="project-more">
                 <img
-                  class="shot"
                   src="assets/projects/pixel-books-novels.webp"
                   srcset="
-                    assets/projects/pixel-books-novels-640.webp 640w,
-                    assets/projects/pixel-books-novels.webp 1280w
+                    assets/projects/pixel-books-novels-640.webp  640w,
+                    assets/projects/pixel-books-novels.webp     1280w
                   "
-                  sizes="(max-width: 800px) 42vw, 260px"
+                  sizes="(max-width: 899px) 45vw, 290px"
                   width="1280"
                   height="889"
                   loading="lazy"
                   decoding="async"
                   alt="Pixel Books novels list with covers and prices"
-                />
-                <img
-                  class="shot"
+                /><img
                   src="assets/projects/pixel-books-book-page.webp"
                   srcset="
-                    assets/projects/pixel-books-book-page-640.webp 640w,
-                    assets/projects/pixel-books-book-page.webp 1280w
+                    assets/projects/pixel-books-book-page-640.webp  640w,
+                    assets/projects/pixel-books-book-page.webp     1280w
                   "
-                  sizes="(max-width: 800px) 42vw, 260px"
+                  sizes="(max-width: 899px) 45vw, 290px"
                   width="1280"
                   height="889"
                   loading="lazy"
@@ -541,65 +563,98 @@
                 />
               </div>
             </div>
-            <div class="project-info">
+            <div class="project-text">
               <p>
                 A platform for buying, borrowing and reading eBooks online, with
                 payments through Razorpay.
               </p>
-              <h4 class="detail-label">What I did</h4>
-              <ul class="exp-points">
+              <h4>What I did</h4>
+              <ul class="project-points">
                 <li>
-                  Owned the whole frontend, built with Angular SSR (server-side rendering),
-                  with hydration and SEO for each book
+                  Owned the whole frontend, built with Angular SSR (server-side
+                  rendering), with hydration and SEO for each book
                 </li>
                 <li>
                   Built the in-browser EPUB reader on epub.js, with multi-color
                   highlighting, underline, bold and a custom interface
                 </li>
                 <li>
-                  Built the cart with promo codes, Razorpay payments and phone OTP login
+                  Built the cart with promo codes, Razorpay payments and phone OTP
+                  login
                 </li>
                 <li>
-                  Built book search and the shared components, including the search bar,
-                  book cards, buttons, loaders and toasts
+                  Built book search and the shared components, including the search
+                  bar, book cards, buttons, loaders and toasts
                 </li>
               </ul>
               <div class="tag-row">
-                <span>Angular v17</span>
-                <span>SSR</span>
-                <span>Tailwind</span>
-                <span>Firebase</span>
-                <span>RxJS</span>
-                <span>Razorpay</span>
-              </div>
-              <div class="project-links">
-                <a
-                  href="https://www.pixelbooksapp.com"
-                  target="_blank"
-                  rel="noopener"
-                  class="live-link"
-                  aria-label="Visit live site: Pixel Books"
-                  >Visit live site →</a
-                >
+                <span>Angular v17</span><span>SSR</span><span>Tailwind</span
+                ><span>Firebase</span><span>RxJS</span><span>Razorpay</span>
               </div>
             </div>
-          </article>
-
-          <article class="project project-text reveal-scale">
-            <div class="project-info">
-              <h3>Brandwatch <span class="ser">SMM</span></h3>
-              <div class="project-type">
-                <span class="num">— Social media management and analytics</span>
+          </div>
+        </li>
+        <li class="project">
+          <div class="project-top">
+            <h3>Brandwatch <span class="ser">SMM</span></h3>
+            <span class="project-go" aria-hidden="true"
+              ><svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M7 17 17 7M8 7h9v9" /></svg
+            ></span>
+          </div>
+          <div class="project-thumb is-art">
+            <img
+              src="assets/projects/brandwatch-illustration.svg"
+              width="640"
+              height="444"
+              loading="lazy"
+              decoding="async"
+              alt=""
+            />
+          </div>
+          <p class="project-line">
+            One dashboard to manage social media accounts, with brand
+            monitoring and insights.
+          </p>
+          <div class="project-foot"><span>Social media analytics</span></div>
+          <div class="project-detail is-art">
+            <div class="project-kind">
+              <span
+                >Social media
+                <span class="wide-only">management and </span>analytics</span
+              >
+            </div>
+            <div class="project-head"></div>
+            <div class="project-media">
+              <div class="project-main is-art">
+                <img
+                  src="assets/projects/brandwatch-illustration.svg"
+                  width="640"
+                  height="444"
+                  loading="lazy"
+                  decoding="async"
+                  alt="A speech bubble with a bar chart, and a reply"
+                />
               </div>
+            </div>
+            <div class="project-text">
               <p>
-                Lets users connect and manage multiple social media accounts from one
-                dashboard, with brand monitoring, competitor analysis and audience
-                insights.
+                Lets users connect and manage multiple social media accounts from
+                one dashboard, with brand monitoring, competitor analysis and
+                audience insights.
               </p>
-            </div>
-            <div class="project-info">
-              <h4 class="detail-label">What I did</h4>
-              <ul class="exp-points">
+              <h4>What I did</h4>
+              <ul class="project-points">
                 <li>
                   Built the complete Segments feature on the frontend in Angular v22
                 </li>
@@ -609,102 +664,172 @@
                 <li>
                   Worked on brand and post comparisons in the Benchmark module
                 </li>
+                <li>Helped migrate the app's state from Redux to NgRx</li>
                 <li>
-                  Helped migrate the app's state from Redux to NgRx
-                </li>
-                <li>
-                  Built a shared toast message component for use across the monorepo, and
-                  added multi-language support and Mixpanel tracking
+                  Built a shared toast message component for use across the
+                  monorepo, and added multi-language support and Mixpanel tracking
                 </li>
               </ul>
               <div class="tag-row">
-                <span>Angular v22</span>
-                <span>TypeScript</span>
-                <span>NgRx</span>
-                <span>Redux</span>
-                <span>Monorepo</span>
-                <span>i18n</span>
-                <span>Mixpanel</span>
+                <span>Angular v22</span><span>TypeScript</span><span>NgRx</span
+                ><span>Redux</span><span>Monorepo</span><span>i18n</span
+                ><span>Mixpanel</span>
               </div>
             </div>
-          </article>
-
-          <article class="project reveal-scale">
+          </div>
+        </li>
+        <li class="project">
+          <div class="project-top">
+            <h3>Gym<span class="ser">Track</span></h3>
+            <span class="project-go" aria-hidden="true"
+              ><svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M7 17 17 7M8 7h9v9" /></svg
+            ></span>
+          </div>
+          <div class="project-thumb">
+            <img
+              src="assets/projects/gymtrack-card.webp"
+              srcset="
+                assets/projects/gymtrack-card-640.webp  640w,
+                assets/projects/gymtrack-card.webp     1010w
+              "
+              sizes="(max-width: 899px) 272px, 328px"
+              width="1010"
+              height="880"
+              loading="lazy"
+              decoding="async"
+              alt=""
+            />
+          </div>
+          <p class="project-line">
+            A mobile-first app to plan routines, log workouts and track
+            progress with graphs.
+          </p>
+          <div class="project-foot">
+            <span>Workout tracker</span
+            ><span class="own-tag">Personal project</span>
+          </div>
+          <div class="project-detail">
+            <div class="project-kind">
+              <span>Workout tracker<span class="wide-only"> web app</span></span
+              ><span class="own-tag">Personal project</span>
+            </div>
             <div class="project-head">
-              <h3>Gym<span class="ser">Track</span></h3>
-              <div class="project-type">
-                <span class="num">— Workout tracker web app</span>
-                <span class="own-tag">Personal project</span>
+              <div class="project-links">
+                <a
+                  class="project-link"
+                  href="https://allenpallath.github.io/gym-track/"
+                  target="_blank"
+                  rel="noopener"
+                  aria-label="Visit live site: GymTrack"
+                  >Visit live site
+                  <svg
+                    width="16"
+                    height="16"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M7 17 17 7M8 7h9v9" /></svg></a
+                ><a
+                  class="project-link"
+                  href="https://github.com/allenpallath/gym-track"
+                  target="_blank"
+                  rel="noopener"
+                  aria-label="GitHub: GymTrack"
+                  >GitHub
+                  <svg
+                    width="16"
+                    height="16"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M7 17 17 7M8 7h9v9" /></svg></a
+                ><span class="project-status">● In development</span>
               </div>
             </div>
             <div class="project-media">
-              <div class="phone-row" role="group" aria-label="GymTrack screens">
+              <div class="project-main is-phones">
                 <img
-                  class="shot"
-                  src="assets/projects/gymtrack-progress.webp"
+                  src="assets/projects/gymtrack-card.webp"
                   srcset="
-                    assets/projects/gymtrack-progress-320.webp 320w,
-                    assets/projects/gymtrack-progress.webp 485w
+                    assets/projects/gymtrack-card-640.webp  640w,
+                    assets/projects/gymtrack-card.webp     1010w
                   "
-                  sizes="(max-width: 600px) 145px, (max-width: 800px) 30vw, 200px"
-                  width="485"
-                  height="980"
+                  sizes="(max-width: 899px) 90vw, 560px"
+                  width="1010"
+                  height="880"
                   loading="lazy"
                   decoding="async"
-                  alt="GymTrack progress page with weekly volume and exercise progress graphs"
+                  alt="GymTrack progress graphs and a live workout"
                 />
+              </div>
+              <div class="project-more">
                 <img
-                  class="shot"
-                  src="assets/projects/gymtrack-live-session.webp"
-                  srcset="
-                    assets/projects/gymtrack-live-session-320.webp 320w,
-                    assets/projects/gymtrack-live-session.webp 485w
-                  "
-                  sizes="(max-width: 600px) 145px, (max-width: 800px) 30vw, 200px"
-                  width="485"
-                  height="980"
-                  loading="lazy"
-                  decoding="async"
-                  alt="GymTrack live workout with ticked sets, a suggested weight increase and a rest timer"
-                />
-                <img
-                  class="shot"
                   src="assets/projects/gymtrack-routine.webp"
                   srcset="
                     assets/projects/gymtrack-routine-320.webp 320w,
-                    assets/projects/gymtrack-routine.webp 485w
+                    assets/projects/gymtrack-routine.webp     485w
                   "
-                  sizes="(max-width: 600px) 145px, (max-width: 800px) 30vw, 200px"
+                  sizes="(max-width: 899px) 45vw, 290px"
                   width="485"
                   height="980"
                   loading="lazy"
                   decoding="async"
                   alt="GymTrack routine editor with sets, reps, weights and a progression rule"
+                /><img
+                  src="assets/projects/gymtrack-exercise-guide.webp"
+                  srcset="
+                    assets/projects/gymtrack-exercise-guide-320.webp 320w,
+                    assets/projects/gymtrack-exercise-guide.webp     485w
+                  "
+                  sizes="(max-width: 899px) 45vw, 290px"
+                  width="485"
+                  height="980"
+                  loading="lazy"
+                  decoding="async"
+                  alt="GymTrack exercise guide"
                 />
               </div>
-              <div class="project-shots">
+              <div class="project-more">
                 <img
-                  class="shot"
                   src="assets/projects/gymtrack-records.webp"
                   srcset="
                     assets/projects/gymtrack-records-320.webp 320w,
-                    assets/projects/gymtrack-records.webp 485w
+                    assets/projects/gymtrack-records.webp     485w
                   "
-                  sizes="(max-width: 800px) 42vw, 260px"
+                  sizes="(max-width: 899px) 45vw, 290px"
                   width="485"
                   height="337"
                   loading="lazy"
                   decoding="async"
                   alt="GymTrack workout summary showing two new personal records"
-                />
-                <img
-                  class="shot"
+                /><img
                   src="assets/projects/gymtrack-exercises.webp"
                   srcset="
                     assets/projects/gymtrack-exercises-640.webp 640w,
-                    assets/projects/gymtrack-exercises.webp 800w
+                    assets/projects/gymtrack-exercises.webp     800w
                   "
-                  sizes="(max-width: 800px) 42vw, 260px"
+                  sizes="(max-width: 899px) 45vw, 290px"
                   width="800"
                   height="556"
                   loading="lazy"
@@ -713,68 +838,88 @@
                 />
               </div>
             </div>
-            <div class="project-info">
+            <div class="project-text">
               <p>
-                A mobile-first web app for planning routines, logging live sessions and
-                tracking progress with graphs, with 870+ exercises.
+                A mobile-first web app for planning routines, logging live sessions
+                and tracking progress with graphs, with 870+ exercises.
               </p>
-              <h4 class="detail-label">What I did</h4>
-              <ul class="exp-points">
+              <h4>What I did</h4>
+              <ul class="project-points">
                 <li>
                   Own the full app: the idea, design, features and architecture
                 </li>
                 <li>
-                  Built the frontend, including routing and shared components, with data
-                  kept on the device in IndexedDB
+                  Built the frontend, including routing and shared components, with
+                  data kept on the device in IndexedDB
                 </li>
                 <li>
-                  Put data access behind one layer so a backend can be added. The backend
-                  is being planned now
+                  Put data access behind one layer so a backend can be added. The
+                  backend is being planned now
                 </li>
               </ul>
               <div class="tag-row">
-                <span>Angular v21</span>
-                <span>TypeScript</span>
-                <span>IndexedDB</span>
-                <span>Tailwind</span>
-                <span>Chart.js</span>
-              </div>
-              <div class="project-links">
-                <a
-                  href="https://allenpallath.github.io/gym-track/"
-                  target="_blank"
-                  rel="noopener"
-                  class="live-link"
-                  aria-label="Visit live site: GymTrack"
-                  >Visit live site →</a
-                >
-                <a
-                  href="https://github.com/allenpallath/gym-track"
-                  target="_blank"
-                  rel="noopener"
-                  class="live-link"
-                  aria-label="GitHub: GymTrack"
-                  >GitHub →</a
-                >
-                <span class="project-status">● In development</span>
+                <span>Angular v21</span><span>TypeScript</span><span>IndexedDB</span
+                ><span>Tailwind</span><span>Chart.js</span>
               </div>
             </div>
-          </article>
-
-          <article class="project project-text reveal-scale">
-            <div class="project-info">
-              <h3>Service <span class="ser">Request</span> Suite</h3>
-              <div class="project-type">
-                <span class="num">— Enterprise</span>
+          </div>
+        </li>
+        <li class="project">
+          <div class="project-top">
+            <h3>Service <span class="ser">Request</span> Suite</h3>
+            <span class="project-go" aria-hidden="true"
+              ><svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M7 17 17 7M8 7h9v9" /></svg
+            ></span>
+          </div>
+          <div class="project-thumb is-art">
+            <img
+              src="assets/projects/service-request-suite-illustration.svg"
+              width="640"
+              height="444"
+              loading="lazy"
+              decoding="async"
+              alt=""
+            />
+          </div>
+          <p class="project-line">
+            Two apps for service requests: one to build the forms, one where
+            users fill them in.
+          </p>
+          <div class="project-foot"><span>Enterprise</span></div>
+          <div class="project-detail is-art">
+            <div class="project-kind"><span>Enterprise</span></div>
+            <div class="project-head"></div>
+            <div class="project-media">
+              <div class="project-main is-art">
+                <img
+                  src="assets/projects/service-request-suite-illustration.svg"
+                  width="640"
+                  height="444"
+                  loading="lazy"
+                  decoding="async"
+                  alt="A form builder, with one field being dropped in"
+                />
               </div>
+            </div>
+            <div class="project-text">
               <p>
-                A suite for creating and tracking service requests. It has two apps in
-                one monorepo: one to build the forms, and one where users fill them in.
+                A suite for creating and tracking service requests. It has two apps
+                in one monorepo: one to build the forms, and one where users fill
+                them in.
               </p>
-            </div>
-            <div class="project-info">
-              <h4 class="detail-label">What I did</h4>
-              <ul class="exp-points">
+              <h4>What I did</h4>
+              <ul class="project-points">
                 <li>
                   Planned and owned the whole frontend, leading and guiding five
                   developers
@@ -800,76 +945,179 @@
                 </li>
               </ul>
               <div class="tag-row">
-                <span>Angular v20</span>
-                <span>TypeScript</span>
-                <span>Microfrontends</span>
-                <span>Tailwind</span>
-                <span>RxJS</span>
-                <span>Monorepo</span>
-                <span>Standalone components</span>
+                <span>Angular v20</span><span>TypeScript</span
+                ><span>Microfrontends</span><span>Tailwind</span><span>RxJS</span
+                ><span>Monorepo</span><span>Standalone components</span>
               </div>
             </div>
-          </article>
-
-          <article class="project project-text reveal-scale">
-            <div class="project-info">
-              <h3>Lab <span class="ser">Information</span> System</h3>
-              <div class="project-type">
-                <span class="num">— Healthcare</span>
+          </div>
+        </li>
+        <li class="project">
+          <div class="project-top">
+            <h3>Lab <span class="ser">Information</span> System</h3>
+            <span class="project-go" aria-hidden="true"
+              ><svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M7 17 17 7M8 7h9v9" /></svg
+            ></span>
+          </div>
+          <div class="project-thumb is-art">
+            <img
+              src="assets/projects/lab-information-system-illustration.svg"
+              width="640"
+              height="444"
+              loading="lazy"
+              decoding="async"
+              alt=""
+            />
+          </div>
+          <p class="project-line">
+            Helps diagnostic labs manage orders, samples, lab reports and
+            analytics.
+          </p>
+          <div class="project-foot"><span>Healthcare</span></div>
+          <div class="project-detail is-art">
+            <div class="project-kind"><span>Healthcare</span></div>
+            <div class="project-head"></div>
+            <div class="project-media">
+              <div class="project-main is-art">
+                <img
+                  src="assets/projects/lab-information-system-illustration.svg"
+                  width="640"
+                  height="444"
+                  loading="lazy"
+                  decoding="async"
+                  alt="A lab flask, two test tubes and a report"
+                />
               </div>
+            </div>
+            <div class="project-text">
               <p>
                 A web platform for diagnostic labs to manage orders and samples, lab
                 reports and analytics.
               </p>
-            </div>
-            <div class="project-info">
-              <h4 class="detail-label">What I did</h4>
-              <ul class="exp-points">
+              <h4>What I did</h4>
+              <ul class="project-points">
                 <li>
                   Worked on the web app in a microfrontend architecture with Module
                   Federation
                 </li>
-                <li>
-                  Used NgRx for state management
-                </li>
-                <li>
-                  Built graphs, analytics and lab report screens
-                </li>
+                <li>Used NgRx for state management</li>
+                <li>Built graphs, analytics and lab report screens</li>
               </ul>
               <div class="tag-row">
-                <span>Angular</span>
-                <span>Microfrontends</span>
-                <span>Module Federation</span>
-                <span>NgRx</span>
+                <span>Angular</span><span>Microfrontends</span
+                ><span>Module Federation</span><span>NgRx</span>
               </div>
             </div>
-          </article>
-        </div>
-
-        <div class="projects-stack" id="more-projects">
-          <article class="project reveal-scale">
+          </div>
+        </li>
+        <li class="project">
+          <div class="project-top">
+            <h3>Fashion<span class="ser">Finder</span> India</h3>
+            <span class="project-go" aria-hidden="true"
+              ><svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M7 17 17 7M8 7h9v9" /></svg
+            ></span>
+          </div>
+          <div class="project-thumb is-shot">
+            <img
+              src="assets/projects/fashionfinder-results.webp"
+              srcset="
+                assets/projects/fashionfinder-results-640.webp  640w,
+                assets/projects/fashionfinder-results.webp     1280w
+              "
+              sizes="(max-width: 899px) 272px, 328px"
+              width="1280"
+              height="889"
+              loading="lazy"
+              decoding="async"
+              alt=""
+            />
+          </div>
+          <p class="project-line">
+            Search Indian fashion stores in one place by dress type, colour,
+            occasion and price.
+          </p>
+          <div class="project-foot">
+            <span>Product search</span><span class="own-tag">Personal project</span>
+          </div>
+          <div class="project-detail">
+            <div class="project-kind">
+              <span>Full stack product search</span
+              ><span class="own-tag">Personal project</span>
+            </div>
             <div class="project-head">
-              <h3>Fashion<span class="ser">Finder</span> India</h3>
-              <div class="project-type">
-                <span class="num">— Full stack product search</span>
-                <span class="own-tag">Personal project</span>
+              <div class="project-links">
+                <a
+                  class="project-link"
+                  href="https://fashion-finder-india.pages.dev/"
+                  target="_blank"
+                  rel="noopener"
+                  aria-label="Visit live site: FashionFinder India"
+                  >Visit live site
+                  <svg
+                    width="16"
+                    height="16"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M7 17 17 7M8 7h9v9" /></svg></a
+                ><a
+                  class="project-link"
+                  href="https://github.com/allenpallath/fashion-finder-india"
+                  target="_blank"
+                  rel="noopener"
+                  aria-label="GitHub: FashionFinder India"
+                  >GitHub
+                  <svg
+                    width="16"
+                    height="16"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M7 17 17 7M8 7h9v9" /></svg
+                ></a>
               </div>
             </div>
             <div class="project-media">
-              <div class="project-visual">
-                <div class="browser-frame">
-                  <span class="dot"></span><span class="dot"></span
-                  ><span class="dot"></span>
-                  <span class="url">fashion-finder-india.pages.dev</span>
-                </div>
+              <div class="project-main is-shot">
                 <img
-                  class="shot"
                   src="assets/projects/fashionfinder-results.webp"
                   srcset="
-                    assets/projects/fashionfinder-results-640.webp 640w,
-                    assets/projects/fashionfinder-results.webp 1280w
+                    assets/projects/fashionfinder-results-640.webp  640w,
+                    assets/projects/fashionfinder-results.webp     1280w
                   "
-                  sizes="(max-width: 800px) 88vw, 540px"
+                  sizes="(max-width: 899px) 90vw, 560px"
                   width="1280"
                   height="889"
                   loading="lazy"
@@ -877,29 +1125,26 @@
                   alt="FashionFinder results showing eight anarkali kurtas with photo, price and store"
                 />
               </div>
-              <div class="project-shots">
+              <div class="project-more">
                 <img
-                  class="shot"
                   src="assets/projects/fashionfinder-search.webp"
                   srcset="
-                    assets/projects/fashionfinder-search-640.webp 640w,
-                    assets/projects/fashionfinder-search.webp 1280w
+                    assets/projects/fashionfinder-search-640.webp  640w,
+                    assets/projects/fashionfinder-search.webp     1280w
                   "
-                  sizes="(max-width: 800px) 42vw, 260px"
+                  sizes="(max-width: 899px) 45vw, 290px"
                   width="1280"
                   height="889"
                   loading="lazy"
                   decoding="async"
                   alt="FashionFinder search form with dress type, colour, occasion and price"
-                />
-                <img
-                  class="shot"
+                /><img
                   src="assets/projects/fashionfinder-wishlist.webp"
                   srcset="
-                    assets/projects/fashionfinder-wishlist-640.webp 640w,
-                    assets/projects/fashionfinder-wishlist.webp 1280w
+                    assets/projects/fashionfinder-wishlist-640.webp  640w,
+                    assets/projects/fashionfinder-wishlist.webp     1280w
                   "
-                  sizes="(max-width: 800px) 42vw, 260px"
+                  sizes="(max-width: 899px) 45vw, 290px"
                   width="1280"
                   height="889"
                   loading="lazy"
@@ -908,79 +1153,129 @@
                 />
               </div>
             </div>
-            <div class="project-info">
+            <div class="project-text">
               <p>
-                One search across Indian fashion stores by dress type, colour, occasion
-                and price.
+                One search across Indian fashion stores by dress type, colour,
+                occasion and price.
               </p>
-              <h4 class="detail-label">What I did</h4>
-              <ul class="exp-points">
+              <h4>What I did</h4>
+              <ul class="project-points">
                 <li>
-                  Built the Angular app and its own Node.js API, hosted on Cloudflare
+                  Built the Angular app and its own Node.js API, hosted on
+                  Cloudflare
                 </li>
+                <li>Used SerpApi to get live product listings</li>
                 <li>
-                  Used SerpApi to get live product listings
+                  Added listing comparison and a wishlist, with store links looked
+                  up only when needed
                 </li>
-                <li>
-                  Added listing comparison and a wishlist, with store links looked up only
-                  when needed
-                </li>
-                <li>
-                  Set up CI/CD with GitHub Actions
-                </li>
+                <li>Set up CI/CD with GitHub Actions</li>
               </ul>
               <div class="tag-row">
-                <span>Angular v21</span>
-                <span>Node.js</span>
-                <span>SerpApi</span>
-                <span>Cloudflare</span>
-                <span>REST API</span>
-                <span>GitHub Actions</span>
-              </div>
-              <div class="project-links">
-                <a
-                  href="https://fashion-finder-india.pages.dev/"
-                  target="_blank"
-                  rel="noopener"
-                  class="live-link"
-                  aria-label="Visit live site: FashionFinder India"
-                  >Visit live site →</a
-                >
-                <a
-                  href="https://github.com/allenpallath/fashion-finder-india"
-                  target="_blank"
-                  rel="noopener"
-                  class="live-link"
-                  aria-label="GitHub: FashionFinder India"
-                  >GitHub →</a
-                >
+                <span>Angular v21</span><span>Node.js</span><span>SerpApi</span
+                ><span>Cloudflare</span><span>REST API</span
+                ><span>GitHub Actions</span>
               </div>
             </div>
-          </article>
-
-          <article class="project reveal-scale">
+          </div>
+        </li>
+        <li class="project">
+          <div class="project-top">
+            <h3>Flat <span class="ser">3D</span> View</h3>
+            <span class="project-go" aria-hidden="true"
+              ><svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M7 17 17 7M8 7h9v9" /></svg
+            ></span>
+          </div>
+          <div class="project-thumb is-shot">
+            <img
+              src="assets/projects/flat-3d-dollhouse.webp"
+              srcset="
+                assets/projects/flat-3d-dollhouse-640.webp  640w,
+                assets/projects/flat-3d-dollhouse.webp     1280w
+              "
+              sizes="(max-width: 899px) 272px, 328px"
+              width="1280"
+              height="889"
+              loading="lazy"
+              decoding="async"
+              alt=""
+            />
+          </div>
+          <p class="project-line">
+            A walkable 3D model of a 2BHK flat, for planning furniture before
+            interiors begin.
+          </p>
+          <div class="project-foot">
+            <span>Interactive 3D</span><span class="own-tag">Personal project</span>
+          </div>
+          <div class="project-detail">
+            <div class="project-kind">
+              <span>Interactive 3D</span
+              ><span class="own-tag">Personal project</span>
+            </div>
             <div class="project-head">
-              <h3>Flat <span class="ser">3D</span> View</h3>
-              <div class="project-type">
-                <span class="num">— Interactive 3D</span>
-                <span class="own-tag">Personal project</span>
+              <div class="project-links">
+                <a
+                  class="project-link"
+                  href="https://allenpallath.github.io/flat-3d-view/"
+                  target="_blank"
+                  rel="noopener"
+                  aria-label="Visit live site: Flat 3D View"
+                  >Visit live site
+                  <svg
+                    width="16"
+                    height="16"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M7 17 17 7M8 7h9v9" /></svg></a
+                ><a
+                  class="project-link"
+                  href="https://github.com/allenpallath/flat-3d-view"
+                  target="_blank"
+                  rel="noopener"
+                  aria-label="GitHub: Flat 3D View"
+                  >GitHub
+                  <svg
+                    width="16"
+                    height="16"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M7 17 17 7M8 7h9v9" /></svg
+                ></a>
               </div>
             </div>
             <div class="project-media">
-              <div class="project-visual">
-                <div class="browser-frame">
-                  <span class="dot"></span><span class="dot"></span
-                  ><span class="dot"></span>
-                  <span class="url">allenpallath.github.io/flat-3d-view</span>
-                </div>
+              <div class="project-main is-shot">
                 <img
-                  class="shot"
                   src="assets/projects/flat-3d-dollhouse.webp"
                   srcset="
-                    assets/projects/flat-3d-dollhouse-640.webp 640w,
-                    assets/projects/flat-3d-dollhouse.webp 1280w
+                    assets/projects/flat-3d-dollhouse-640.webp  640w,
+                    assets/projects/flat-3d-dollhouse.webp     1280w
                   "
-                  sizes="(max-width: 800px) 88vw, 540px"
+                  sizes="(max-width: 899px) 90vw, 560px"
                   width="1280"
                   height="889"
                   loading="lazy"
@@ -988,29 +1283,26 @@
                   alt="Flat 3D View dollhouse mode showing the furnished flat from above without its ceilings"
                 />
               </div>
-              <div class="project-shots">
+              <div class="project-more">
                 <img
-                  class="shot"
                   src="assets/projects/flat-3d-walk.webp"
                   srcset="
-                    assets/projects/flat-3d-walk-640.webp 640w,
-                    assets/projects/flat-3d-walk.webp 1280w
+                    assets/projects/flat-3d-walk-640.webp  640w,
+                    assets/projects/flat-3d-walk.webp     1280w
                   "
-                  sizes="(max-width: 800px) 42vw, 260px"
+                  sizes="(max-width: 899px) 45vw, 290px"
                   width="1280"
                   height="889"
                   loading="lazy"
                   decoding="async"
                   alt="Flat 3D View walk mode in the hall, looking at the TV wall and balcony"
-                />
-                <img
-                  class="shot"
+                /><img
                   src="assets/projects/flat-3d-plan.webp"
                   srcset="
-                    assets/projects/flat-3d-plan-640.webp 640w,
-                    assets/projects/flat-3d-plan.webp 1280w
+                    assets/projects/flat-3d-plan-640.webp  640w,
+                    assets/projects/flat-3d-plan.webp     1280w
                   "
-                  sizes="(max-width: 800px) 42vw, 260px"
+                  sizes="(max-width: 899px) 45vw, 290px"
                   width="1280"
                   height="889"
                   loading="lazy"
@@ -1019,14 +1311,14 @@
                 />
               </div>
             </div>
-            <div class="project-info">
+            <div class="project-text">
               <p>
                 A walkable, to-scale 3D model of a 2BHK flat in the browser, for
-                planning furniture, electrical points and TV placement before interiors
-                begin.
+                planning furniture, electrical points and TV placement before
+                interiors begin.
               </p>
-              <h4 class="detail-label">What I did</h4>
-              <ul class="exp-points">
+              <h4>What I did</h4>
+              <ul class="project-points">
                 <li>
                   Planned the app and made the architecture decisions, including the
                   framework, the 3D library and how to build each part
@@ -1034,117 +1326,320 @@
                 <li>
                   Chose React and TypeScript with Three.js through React Three Fiber
                 </li>
-                <li>
-                  Built walk, dollhouse and floor plan views
-                </li>
+                <li>Built walk, dollhouse and floor plan views</li>
                 <li>
                   Added tests that check every room against the size on the original
                   drawing
                 </li>
+                <li>Used Claude Code to build it from my plan</li>
+              </ul>
+              <div class="tag-row">
+                <span>React</span><span>TypeScript</span><span>Three.js</span>
+              </div>
+            </div>
+          </div>
+        </li>
+        <li class="project">
+          <div class="project-top">
+            <h3>DNA Sample <span class="ser">Dashboard</span></h3>
+            <span class="project-go" aria-hidden="true"
+              ><svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M7 17 17 7M8 7h9v9" /></svg
+            ></span>
+          </div>
+          <div class="project-thumb is-art">
+            <img
+              src="assets/projects/dna-dashboard-illustration.svg"
+              width="640"
+              height="444"
+              loading="lazy"
+              decoding="async"
+              alt=""
+            />
+          </div>
+          <p class="project-line">
+            A dashboard for managing incoming DNA samples and seeing the
+            status of each one.
+          </p>
+          <div class="project-foot"><span>Healthcare</span></div>
+          <div class="project-detail is-art">
+            <div class="project-kind"><span>Healthcare</span></div>
+            <div class="project-head"></div>
+            <div class="project-media">
+              <div class="project-main is-art">
+                <img
+                  src="assets/projects/dna-dashboard-illustration.svg"
+                  width="640"
+                  height="444"
+                  loading="lazy"
+                  decoding="async"
+                  alt="A DNA strand"
+                />
+              </div>
+            </div>
+            <div class="project-text">
+              <p>
+                A dashboard for managing incoming DNA samples and seeing the status
+                of each one.
+              </p>
+              <h4>What I did</h4>
+              <ul class="project-points">
+                <li>Built pages for the different types of DNA sample</li>
+                <li>Built listing pages with pagination</li>
+                <li>Built reactive forms and file uploads</li>
+                <li>Added sign-in with Azure SSO</li>
+              </ul>
+              <div class="tag-row">
+                <span>Angular v16</span><span>Reactive Forms</span
+                ><span>Azure SSO</span>
+              </div>
+            </div>
+          </div>
+        </li>
+        <li class="project">
+          <div class="project-top">
+            <h3>EPUB Reader <span class="ser">for Angular</span></h3>
+            <span class="project-go" aria-hidden="true"
+              ><svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M7 17 17 7M8 7h9v9" /></svg
+            ></span>
+          </div>
+          <div class="project-thumb">
+            <img
+              src="assets/projects/epub-reader-card.webp"
+              srcset="
+                assets/projects/epub-reader-card-640.webp  640w,
+                assets/projects/epub-reader-card.webp     1280w
+              "
+              sizes="(max-width: 899px) 272px, 328px"
+              width="1280"
+              height="980"
+              loading="lazy"
+              decoding="async"
+              alt=""
+            />
+          </div>
+          <p class="project-line">
+            An open source package that adds an EPUB eBook reader to Angular
+            apps.
+          </p>
+          <div class="project-foot">
+            <span>Open source</span><span class="own-tag">Personal project</span>
+          </div>
+          <div class="project-detail">
+            <div class="project-kind">
+              <span>Open source<span class="wide-only"> package</span></span
+              ><span class="own-tag">Personal project</span>
+            </div>
+            <div class="project-head">
+              <div class="project-links">
+                <a
+                  class="project-link"
+                  href="https://www.npmjs.com/package/ngx-epub-reader"
+                  target="_blank"
+                  rel="noopener"
+                  aria-label="View on npm: EPUB Reader for Angular"
+                  >View on npm
+                  <svg
+                    width="16"
+                    height="16"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M7 17 17 7M8 7h9v9" /></svg></a
+                ><a
+                  class="project-link"
+                  href="https://allenpallath.github.io/ngx-epub-reader/"
+                  target="_blank"
+                  rel="noopener"
+                  aria-label="Live demo: EPUB Reader for Angular"
+                  >Live demo
+                  <svg
+                    width="16"
+                    height="16"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M7 17 17 7M8 7h9v9" /></svg></a
+                ><a
+                  class="project-link"
+                  href="https://github.com/allenpallath/ngx-epub-reader"
+                  target="_blank"
+                  rel="noopener"
+                  aria-label="GitHub: EPUB Reader for Angular"
+                  >GitHub
+                  <svg
+                    width="16"
+                    height="16"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M7 17 17 7M8 7h9v9" /></svg
+                ></a>
+              </div>
+            </div>
+            <div class="project-media">
+              <div class="project-main is-pair">
+                <img
+                  src="assets/projects/epub-reader-card.webp"
+                  srcset="
+                    assets/projects/epub-reader-card-640.webp  640w,
+                    assets/projects/epub-reader-card.webp     1280w
+                  "
+                  sizes="(max-width: 899px) 90vw, 560px"
+                  width="1280"
+                  height="980"
+                  loading="lazy"
+                  decoding="async"
+                  alt="EPUB reader in dark on desktop and light on a phone"
+                />
+              </div>
+              <div class="project-more">
+                <img
+                  src="assets/projects/epub-reader-desktop-light.webp"
+                  srcset="
+                    assets/projects/epub-reader-desktop-light-640.webp  640w,
+                    assets/projects/epub-reader-desktop-light.webp     1280w
+                  "
+                  sizes="(max-width: 899px) 45vw, 290px"
+                  width="1280"
+                  height="889"
+                  loading="lazy"
+                  decoding="async"
+                  alt="EPUB reader in its light theme with the chapter list"
+                /><img
+                  src="assets/projects/epub-reader-desktop-dark.webp"
+                  srcset="
+                    assets/projects/epub-reader-desktop-dark-640.webp  640w,
+                    assets/projects/epub-reader-desktop-dark.webp     1280w
+                  "
+                  sizes="(max-width: 899px) 45vw, 290px"
+                  width="1280"
+                  height="889"
+                  loading="lazy"
+                  decoding="async"
+                  alt="EPUB reader in its dark theme"
+                />
+              </div>
+            </div>
+            <div class="project-text">
+              <p>
+                An open source package that adds an EPUB eBook reader to Angular
+                apps. React support is planned.
+              </p>
+              <h4>What it does</h4>
+              <ul class="project-points">
+                <li>Works with server-side rendering</li>
                 <li>
-                  Used Claude Code to build it from my plan
+                  Light, sepia and dark themes, with font, size and line height
+                  controls
+                </li>
+                <li>Search, bookmarks, highlights and underlines</li>
+                <li>
+                  Use the ready-made reader, or only the core with your own
+                  interface
                 </li>
               </ul>
               <div class="tag-row">
-                <span>React</span>
-                <span>TypeScript</span>
-                <span>Three.js</span>
-              </div>
-              <div class="project-links">
-                <a
-                  href="https://allenpallath.github.io/flat-3d-view/"
-                  target="_blank"
-                  rel="noopener"
-                  class="live-link"
-                  aria-label="Visit live site: Flat 3D View"
-                  >Visit live site →</a
-                >
-                <a
-                  href="https://github.com/allenpallath/flat-3d-view"
-                  target="_blank"
-                  rel="noopener"
-                  class="live-link"
-                  aria-label="GitHub: Flat 3D View"
-                  >GitHub →</a
-                >
+                <span>Angular 18+</span><span>TypeScript</span><span>epub.js</span
+                ><span>npm</span><span>MIT license</span>
               </div>
             </div>
-          </article>
-
-          <article class="project project-text reveal-scale">
-            <div class="project-info">
-              <h3>DNA Sample <span class="ser">Dashboard</span></h3>
-              <div class="project-type">
-                <span class="num">— Healthcare</span>
-              </div>
-              <p>
-                A dashboard for managing incoming DNA samples and seeing the status of
-                each one.
-              </p>
-            </div>
-            <div class="project-info">
-              <h4 class="detail-label">What I did</h4>
-              <ul class="exp-points">
-                <li>
-                  Built pages for the different types of DNA sample
-                </li>
-                <li>
-                  Built listing pages with pagination
-                </li>
-                <li>
-                  Built reactive forms and file uploads
-                </li>
-                <li>
-                  Added sign-in with Azure SSO
-                </li>
-              </ul>
-              <div class="tag-row">
-                <span>Angular v16</span>
-                <span>Reactive Forms</span>
-                <span>Azure SSO</span>
-              </div>
-            </div>
-          </article>
-
-          <article class="project project-text reveal-scale">
-            <div class="project-info">
-              <h3>EPUB Reader <span class="ser">for Angular</span></h3>
-              <div class="project-type">
-                <span class="num">— Public package</span>
-                <span class="own-tag">Personal project</span>
-              </div>
-              <p>
-                A public package for adding an EPUB eBook reader to Angular apps. React
-                support is planned.
-              </p>
-            </div>
-            <div class="project-info">
-              <div class="tag-row">
-                <span>Angular v22</span>
-                <span>TypeScript</span>
-              </div>
-              <div class="project-links">
-                <span class="project-status">● In development</span>
+          </div>
+        </li>
+        <li class="project">
+          <div class="project-top">
+            <h3><span class="ser">Knott</span>far</h3>
+            <span class="project-go" aria-hidden="true"
+              ><svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M7 17 17 7M8 7h9v9" /></svg
+            ></span>
+          </div>
+          <div class="project-thumb is-art">
+            <img
+              src="assets/projects/knottfar-illustration.svg"
+              width="640"
+              height="444"
+              loading="lazy"
+              decoding="async"
+              alt=""
+            />
+          </div>
+          <p class="project-line">
+            Plan an event, find and message vendors, and track progress in one
+            app.
+          </p>
+          <div class="project-foot"><span>Events marketplace</span></div>
+          <div class="project-detail is-art">
+            <div class="project-kind"><span>Events marketplace</span></div>
+            <div class="project-head"></div>
+            <div class="project-media">
+              <div class="project-main is-art">
+                <img
+                  src="assets/projects/knottfar-illustration.svg"
+                  width="640"
+                  height="444"
+                  loading="lazy"
+                  decoding="async"
+                  alt="An event calendar with one day marked by a star, under party flags"
+                />
               </div>
             </div>
-          </article>
-
-          <article class="project project-text reveal-scale">
-            <div class="project-info">
-              <h3><span class="ser">Knott</span>far</h3>
-              <div class="project-type">
-                <span class="num">— Events marketplace</span>
-              </div>
+            <div class="project-text">
               <p>
                 An event planning app and vendor marketplace based in Dubai. Users
                 create an event, find and message vendors, and track progress.
               </p>
-            </div>
-            <div class="project-info">
-              <h4 class="detail-label">What I did</h4>
-              <ul class="exp-points">
+              <h4>What I did</h4>
+              <ul class="project-points">
                 <li>
-                  Migrated the PWA to server-side rendering (SSR) for its public pages
+                  Migrated the PWA to server-side rendering (SSR) for its public
+                  pages
                 </li>
                 <li>
                   Reworked the UI and logic of multiple screens for a better user
@@ -1154,65 +1649,149 @@
                   Built event creation, vendor search and messaging, and progress
                   tracking
                 </li>
-                <li>
-                  Added image and video uploads and Google login
-                </li>
+                <li>Added image and video uploads and Google login</li>
               </ul>
               <div class="tag-row">
-                <span>Angular v8</span>
-                <span>PWA</span>
-                <span>SSR</span>
-                <span>Bootstrap</span>
-                <span>REST APIs</span>
+                <span>Angular v8</span><span>PWA</span><span>SSR</span
+                ><span>Bootstrap</span><span>REST APIs</span>
               </div>
             </div>
-          </article>
-
-          <article class="project project-text reveal-scale">
-            <div class="project-info">
-              <h3><span class="ser">Vidyajalakam</span></h3>
-              <div class="project-type">
-                <span class="num">— Non-profit</span>
+          </div>
+        </li>
+        <li class="project">
+          <div class="project-top">
+            <h3><span class="ser">Vidyajalakam</span></h3>
+            <span class="project-go" aria-hidden="true"
+              ><svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M7 17 17 7M8 7h9v9" /></svg
+            ></span>
+          </div>
+          <div class="project-thumb is-art">
+            <img
+              src="assets/projects/vidyajalakam-illustration.svg"
+              width="640"
+              height="444"
+              loading="lazy"
+              decoding="async"
+              alt=""
+            />
+          </div>
+          <p class="project-line">
+            A non-profit project giving laptops and other devices to students
+            in Kerala who can't afford them.
+          </p>
+          <div class="project-foot"><span>Non-profit</span></div>
+          <div class="project-detail is-art">
+            <div class="project-kind"><span>Non-profit</span></div>
+            <div class="project-head"></div>
+            <div class="project-media">
+              <div class="project-main is-art">
+                <img
+                  src="assets/projects/vidyajalakam-illustration.svg"
+                  width="640"
+                  height="444"
+                  loading="lazy"
+                  decoding="async"
+                  alt="A laptop with a heart on its screen, beside a tablet and a phone"
+                />
               </div>
+            </div>
+            <div class="project-text">
               <p>
-                A non-profit project that gives laptops and other devices to students in
-                Kerala who can't afford them.
+                A non-profit project that gives laptops and other devices to
+                students in Kerala who can't afford them.
               </p>
-            </div>
-            <div class="project-info">
-              <h4 class="detail-label">What I did</h4>
-              <ul class="exp-points">
+              <h4>What I did</h4>
+              <ul class="project-points">
                 <li>
-                  Built the React web app from scratch to manage the device inventory
+                  Built the React web app from scratch to manage the device
+                  inventory
                 </li>
-                <li>
-                  Built forms to add devices and change their status
-                </li>
-                <li>
-                  Built a listing page with pagination
-                </li>
+                <li>Built forms to add devices and change their status</li>
+                <li>Built a listing page with pagination</li>
               </ul>
               <div class="tag-row">
-                <span>React</span>
-                <span>Forms</span>
-                <span>Pagination</span>
+                <span>React</span><span>Forms</span><span>Pagination</span>
               </div>
             </div>
-          </article>
+          </div>
+        </li>
+      </ul>
+      <!-- Opened project. script.js moves a project's details in here and back -->
+      <dialog class="viewer" id="viewer" aria-labelledby="viewer-title">
+        <div class="viewer-shade"></div>
+        <div class="viewer-sheet" tabindex="-1">
+          <button type="button" class="round-btn viewer-close" aria-label="Close">
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M6 6l12 12M18 6 6 18" />
+            </svg>
+          </button>
+          <div class="viewer-scroll"></div>
+          <div class="viewer-nav">
+            <span class="round-count">1 of 11</span
+            ><button
+              type="button"
+              class="round-btn"
+              data-turn="-1"
+              aria-label="Previous project"
+            >
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M19 12H5M11 6l-6 6 6 6" />
+              </svg></button
+            ><button
+              type="button"
+              class="round-btn is-lime"
+              data-turn="1"
+              aria-label="Next project"
+            >
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M5 12h14M13 6l6 6-6 6" />
+              </svg>
+            </button>
+          </div>
+          <p class="viewer-say" aria-live="polite"></p>
         </div>
-
-        <!-- Hidden until the script collapses the list above -->
-        <button
-          type="button"
-          class="resume-btn more-btn"
-          id="more-btn"
-          aria-controls="more-projects"
-          aria-expanded="true"
-          hidden
-        >
-          Show fewer
-        </button>
-      </div>
+      </dialog>
     </section>
 
     <section id="about" class="work-section">
@@ -1300,7 +1879,7 @@
           Six years of <span class="ser">shipping</span>.
         </h2>
 
-        <div class="exp-list" style="margin-top: 40px">
+        <div style="margin-top: 40px">
           <div class="exp-item reveal-left">
             <div class="exp-period">Mar 2026 — Dec 2026</div>
             <div>
@@ -1433,9 +2012,9 @@
 
     <section id="skills" class="work-section">
       <div class="wrap">
-        <div class="section-tag">The Stack</div>
+        <div class="section-tag">Skills and tools</div>
         <h2 class="heading-xl reveal">
-          Tools that <span class="ser">earn their keep</span>.
+          What I <span class="ser">work with</span>.
         </h2>
 
         <div class="skills-list stagger">
